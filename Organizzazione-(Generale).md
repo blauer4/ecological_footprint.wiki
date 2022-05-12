@@ -1,5 +1,8 @@
 ### Organizzazione Repository
-....
+La repository verrà organizzata seguendo la seguente struttura:
+* `app` conterrà la parte legata all'API RESTful che si vuole implementare
+* `static` conterrà file statici dedicati all parte grafica dell'applicazione (UI)
+...
 
 ### Strategia di branching
 La strategia di branching utilizzata seguirà la strategia proposta in aula di "Gitflow":
