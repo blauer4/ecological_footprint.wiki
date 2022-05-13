@@ -1,7 +1,7 @@
 ### Membri del gruppo
-1. Vittoria Ossanna 
-2. Fabrizio Sandri 
-3. Laurence Bonat
+1. [Vittoria Ossanna](https://github.com/TudiFrudii)
+2. [Fabrizio Sandri](https://github.com/FabrizioSandri) 
+3. [Laurence Bonat](https://github.com/Lollixzc)
 
 ### Project Idea
 Come gruppo frequentante solo la seconda parte del corso, abbiamo deciso di riprendere il progetto dello scorso anno. 
