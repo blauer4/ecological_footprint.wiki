@@ -6,3 +6,12 @@ Al fine di creare quanto scritto in precedenza, si dà precedenza alla creazione
 * smaltimento rifiuti
 * registrazione e autenticazione dell'utente
 * visione dello storico personale e delle statostiche di base
+### Sprint planning
+
+### Test cases
+
+### Sprint review
+
+### Product backlog refinement
+
+### Sprint retrospective
