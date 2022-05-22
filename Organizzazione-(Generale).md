@@ -52,5 +52,5 @@ Riportiamo al seguente link il documento della [Milestone #4](https://drive.goog
 * nominazione di funzioni e variabili coerenti e comprensibili 
 * codice pulito da eventuali codice di debugging
 * il codice deve essere committato sul branch corretto
-* test di accettazione eseguiti senza errori
+* i test vengono eseguiti senza errori
 * revisione di un altro membro del team
