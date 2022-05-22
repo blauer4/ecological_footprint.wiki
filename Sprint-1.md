@@ -21,8 +21,9 @@ Lo sprint planning è stata la prima fase verso l'inizio del primo sprint. Esso 
 
 Durante l’intero Sprint planning il team non ha subito influenze da parte di persone esterne. 
 
-Riportiamo il link allo Spreadsheet Google contenente lo Sprint Backlog.
+Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheets/d/1bzcGQY1nq3Fp1G8YVWgFwoAS4IWCvP-jEBrGsdJxwOY/edit?usp=sharing) contenente lo Sprint Backlog.
 Come si evince dal burndown chart, il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi.
+
 ### Test cases
 
 ### Sprint review
