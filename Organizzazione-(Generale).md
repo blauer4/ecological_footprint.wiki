@@ -45,7 +45,7 @@ Infine al termine di questo sprint vediamo che il branch `master` contiene un so
 
 ### Product backlog
 * Riportiamo al seguente link il documento della [Milestone #4](https://drive.google.com/file/d/1PyDmLvyMe5ISplnIVEe_-ZJkiGFC1W65/view?usp=sharing)
-* Il product backlog all'inizio della Milestone #5 ha subito delle variazioni come descritto nella sezione Product Backlog refinement. Riportiamo al seguente link [Milestone #4 - updated](https://drive.google.com/file/d/1jG9OxkBYk2fvQrEMYWVdRI9xg0OpXimr/view?usp=sharing)
+* Il product backlog all'inizio della Milestone #5 ha subito delle variazioni come descritto nella sezione Product Backlog refinement. Riportiamo al seguente link della [Milestone #4 aggiornata](https://drive.google.com/file/d/1jG9OxkBYk2fvQrEMYWVdRI9xg0OpXimr/view?usp=sharing) all'inizio della Milestone #5.
 
 ### Definizione di "Done"
 * codice commentato e ben documentato
