@@ -32,8 +32,7 @@ Riportiamo inoltre per completezza la stima della capacità e delle velocity del
 
 ### Test cases
 Si è deciso di utilizzare una tecnica del tipo black-box: in questo scenario non ci si concentra sul codice scritto (si cerca di “dimenticare” il funzionamento del programma in se’), bensì si prende il prodotto e si vanno a testare i casi limite in cui il prodotto non si comporta come ci si aspetta. La chiave di questa metodologia è testare tutti i possibili input in modo esaustivo, in particolare si definisce un numero finito di partizioni di equivalenza che possono andare a rappresentare la totalità degli input che si prendono in considerazione.
-Si riporta di seguito il link al documento con i test cases.
-https://docs.google.com/spreadsheets/d/1oW_Eh_n9CbGNEbwJT0bLmFOGuA4jwtf5feUD8o9Hnms/edit?usp=sharing
+Si riporta di seguito il link al documento con i[Test cases](https://docs.google.com/spreadsheets/d/1oW_Eh_n9CbGNEbwJT0bLmFOGuA4jwtf5feUD8o9Hnms/edit?usp=sharing).
 
 ### Sprint review
 All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. 
