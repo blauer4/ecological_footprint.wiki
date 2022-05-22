@@ -36,3 +36,6 @@ Riportiamo inoltre per completezza la stima della capacità e delle velocity del
 ### Product backlog refinement
 
 ### Sprint retrospective
+I meeting si sono rivelati importanti per il conseguimento della metodologia agile-scrum al fine di rilasciare la prima release funzionale. La dislocazione logistica dei membri del gruppo, ha fatto sì che due di noi si trovassero spesso in presenza per lavorare sul progetto, mentre il terzo lavorasse da remoto. Nonostante ciò, grazie all’utilizzo di piattaforme per la comunicazione in tempo reale, ogni membro del gruppo ha lavorato sempre in parallelo con gli altri.
+La divisione del numero delle user stories tra il primo e secondo sprint è stata dettata dalla disponibilità dei membri del gruppo: ognuno ha messo in evidenza i propri impegni personali in previsione dei periodi di sprint per riuscire a trovare un equilibrio che permetta la conclusione del progetto nei tempi previsti.
+In generale, il gruppo ha lavorato bene seguendo i principi della metodologia agile, non abbiamo rilevato particolari criticità nel conseguimento del progetto: essendo un gruppo di studenti che ha precedentemente lavorato insieme per altri corsi universitari, si apprezza la coesione e l’equilibrio del gruppo, generalmente senza attriti tra i componenti.
