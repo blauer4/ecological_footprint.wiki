@@ -17,6 +17,7 @@ Lo sprint planning è stata la prima fase verso l'inizio del primo sprint. Esso 
   * Le stime vengono discusse dai membri del team, fornendo delle motivazioni valide che portano al consenso dell’intero team
   * Raggiunto il consenso si è proceduto ad analizzare le user stories successive.
 * la stima della capacità del team in termini di ore e la conseguente stima della velocità: per questo sprint si è stimato che la velocity del team sia pari al 70% della capacità del team
+  * la stima delle singole task è effettuata in termini di ore sfruttando le metodologia `Commitment-driven`
 * l’orario e il luogo dei daily scrum meeting 
 
 Durante l’intero Sprint planning il team non ha subito influenze da parte di persone esterne. 
