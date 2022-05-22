@@ -29,7 +29,7 @@ Per completezza riportiamo la descrizione di tutti i branch utilizzati durante l
 * `feauture/listActivity_UI` : sviluppo grafico delle pagine dedicate al listaggio delle attività (Pagina Stats della WebApp)
 * `feauture/transport_activity` : branch utilizzato per lo sviluppo delle task per la user story `transport_insertion` per le gestione e l'aggiunta di nuove attività di tipo trasport al sistema
 * `feauture/garbage_activity` : branch utilizzato per lo sviluppo delle task per la user story `garbage_insertion` per le gestione e l'aggiunta di nuove attività di tipo garbage al sistema
-* `feauture/product_insertion` : branch utilizzato per lo sviluppo delle task per la user story `product_insertion` per le gestione e l'aggiunta di nuove attività di tipo prodotto al sistema	`
+* `feauture/product_insertion` : branch utilizzato per lo sviluppo delle task per la user story `product_insertion` per le gestione e l'aggiunta di nuove attività di tipo prodotto al sistema
 * `feauture/remove_activity` : questo branch incapsula tutte le task relative alla user story dal nome `remove_activity`, le qual gestiscono la rimozione delle attività inserite da un utente
 * `feauture/add_activity_ui` : branch dedicato allo sviluppo grafico della pagina utilizzata per l'inserimento delle attività di tipo `product`, `garbage` e `transport`
 * `feauture/new_food_insertion` : branch relativo alle task della user story `new_food_insertion`
