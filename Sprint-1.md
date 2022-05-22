@@ -5,7 +5,8 @@ Al fine di creare quanto scritto in precedenza, si dà precedenza alla creazione
 * utilizzo mezzi di trasporto
 * smaltimento rifiuti
 * registrazione e autenticazione dell'utente
-* visione dello storico personale e delle statostiche di base
+* visione dello storico personale delle attività
+
 ### Sprint planning
 
 ### Test cases
