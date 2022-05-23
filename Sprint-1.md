@@ -22,7 +22,7 @@ Lo sprint planning è stata la prima fase verso l'inizio del primo sprint. Esso 
 
 Durante l’intero Sprint planning il team non ha subito influenze da parte di persone esterne.
 
-####  Planning Poker
+##### Planning Poker
 Riportiamo nella seguente tabella le stime in story points per la colonna “Estimate” del Product Backlog. Tali stime sono state eseguite sfruttando la tecnica del Planning Poker, dove ogni membro ha messo sul tavolo una carta coperta contenente la propria idea di story points da assegnare ad ogni user stories. Dopo aver scoperto le carte per ogni user story i membri del gruppo hanno cercato di esporre uno alla volta le motivazioni dietro ad ogni stima, per poi giungere ad un compromesso comune. Il risultato dell’applicazione del Planning Poker è visibile nella seguente tabella.
 
 [Planning Poker Spreadsheet](https://docs.google.com/spreadsheets/d/1ZsagHvkEywKgXznf8OtSIWYqqPrmKsQrRjoeUyt-5_g/edit?usp=sharing)
