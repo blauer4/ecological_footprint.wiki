@@ -16,4 +16,4 @@ Nel dettaglio l’applicazione dovrà permettere all’utente di:
 
 ### Links
 * [GitHub repository](https://github.com/Lollixzc/ecological_footprint)
-* [Apiary](https://ecologicalfootprint.docs.apiary.io/)
+* [Documentazione Apiary](https://ecologicalfootprint.docs.apiary.io/)
