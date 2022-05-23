@@ -27,7 +27,11 @@ Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheet
 Come si evince dal burndown chart, il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi.
 
 ##### Stima della capacità e della velocity
-Riportiamo inoltre per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 180 ore e una conseguente velocity pari al 70% di 180 ore, ovvero 126 ore. 
+Riportiamo inoltre per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 170 ore e una conseguente velocity pari al 70% di 170 ore, ovvero 119 ore. 
+
+| Stima della capacità del gruppo: | 170 ore |
+|----------------------------------|---------|
+| Stima della velocity del gruppo: | 119 ore |
 
 ### Test cases
 Si è deciso di utilizzare una tecnica del tipo black-box: in questo scenario non ci si concentra sul codice scritto (si cerca di “dimenticare” il funzionamento del programma in se’), bensì si prende il prodotto e si vanno a testare i casi limite in cui il prodotto non si comporta come ci si aspetta. La chiave di questa metodologia è testare tutti i possibili input in modo esaustivo, in particolare si definisce un numero finito di partizioni di equivalenza che possono andare a rappresentare la totalità degli input che si prendono in considerazione.
