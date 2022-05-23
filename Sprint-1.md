@@ -39,6 +39,10 @@ Si riporta di seguito il link al documento con i [Test cases](https://docs.googl
 
 ### Sprint review
 All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. 
+Nella revisione del software si è notato che alcune scelte potevano essere semplificate per avere un controllo più semplice dell’inserimento degli input. 
+Si è scelto durante lo sprint di spostare alcune user stories per favorirne altre in modo da avere un prodotto utilizzabile per la fine del primo sprint. 
+Ad esempio si è preferito evitare alcuni aspetti grafici come la responsività per il prossimo sprint, in modo da concentrarsi più sulle funzionalità del backend. La grafica è stata quindi pensata solo per uno schermo grande in questo sprint, per poi andare ad adattarla nello sprint finale. Di fatto per tutto il processo ha seguito i vari punti del manifesto Agile. In particolare vista l’ultima scelta di rimandare alcuni aspetti e funzionalità al prossimo sprint è stata dettata dalla stima della capacità e conseguente velocity del team, ma anche dal seguente punto del manifesto Agile: “Individuals and interactions over processes and tools”
+
 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
