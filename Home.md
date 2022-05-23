@@ -15,4 +15,5 @@ Nel dettaglio l’applicazione dovrà permettere all’utente di:
 * personalizzare il proprio profilo permettendo la scelta di un nome utente e un’immagine di profilo.
 
 ### Links
-[GitHub repository](https://github.com/Lollixzc/ecological_footprint)
+* [GitHub repository](https://github.com/Lollixzc/ecological_footprint)
+* [Apiary](https://ecologicalfootprint.docs.apiary.io/)
