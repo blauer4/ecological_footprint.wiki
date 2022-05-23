@@ -46,7 +46,6 @@ Ad esempio si è preferito evitare alcuni aspetti grafici come la responsività 
 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
- 
 Al fine di rispettare gli obiettivi che ci siamo dati per questo primo sprint, si è deciso di diminuire l'importanza di alcune user stories:
 * quelle riguardanti l'_interazione tra gli utenti_. Questo permetterà di sviluppare una release di base di _Ecological Footprint_ che avrà come primo obiettivo il calcolo personale dell'impatto ambientale;
 * l'_aspetto social_ della web app verrà implementata in un secondo momento;
