@@ -12,9 +12,9 @@ La repository verrà organizzata seguendo la seguente struttura:
 
 ### Strategia di branching
 La strategia di branching utilizzata seguirà la strategia proposta in aula di "Gitflow":
-* Il branch `main` fungerà da branch di rilascio dei prototipi funzionanti al termine di ogni sprint della metodologia SCRUM;
+* Il branch `main` funge da branch di rilascio dei prototipi funzionanti al termine di ogni sprint della metodologia SCRUM;
 * Il branch `develop` sarà utilizzato per lo sviluppo di codice e di funzionalità "veloci", che non necessitano la creazione di un branch a se stante
-* Le nuove feauture di una certa valenza verranno create su un branch `feauture/feauture_name` dove `feauture_name` è il nome della funzionalità che si andrà a sviluppare.
+* Le nuove feature di una certa valenza verranno create su un branch `feauture/feauture_name` dove `feauture_name` è il nome della funzionalità che si andrà a sviluppare.
 
 ##### Branch
 Per completezza riportiamo la descrizione di tutti i branch utilizzati durante la stesura di questo progetto
