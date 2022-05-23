@@ -47,7 +47,12 @@ Ad esempio si è preferito evitare alcuni aspetti grafici come la responsività 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
  
-Al fine di rispettare gli obiettivi che ci siamo dati per questo primo sprint, si è deciso di diminuire l'importanza riservata all'interazione tra gli utenti. Questo permetterà di sviluppare una release di base di _Ecological Footprint_ che avrà come primo obiettivo il calcolo personale dell'impatto ambientale. L'aspetto social della web app verrà implementata in un secondo momento. In linea con il Goal che ci siamo dati, anche l'importanza della modifica del profilo è stata diminuita per dare più rilievo alle funzionalità di base che permettono il calcolo dell'impronta ecologica. Tali modifiche sono visualizzabili nel [Product Backlog aggiornato nella Milestone #5](https://drive.google.com/file/d/1jG9OxkBYk2fvQrEMYWVdRI9xg0OpXimr/view?usp=sharing)
+Al fine di rispettare gli obiettivi che ci siamo dati per questo primo sprint, si è deciso di diminuire l'importanza di alcune user stories:
+* quelle riguardanti l'_interazione tra gli utenti_. Questo permetterà di sviluppare una release di base di _Ecological Footprint_ che avrà come primo obiettivo il calcolo personale dell'impatto ambientale;
+* l'_aspetto social_ della web app verrà implementata in un secondo momento;
+* in linea con il Goal che ci siamo dati, anche l'importanza della _modifica del profilo_ è stata diminuita per dare più rilievo alle funzionalità di base che permettono il calcolo dell'impronta ecologica. 
+
+Tali modifiche sono visualizzabili nel [Product Backlog aggiornato nella Milestone #5](https://drive.google.com/file/d/1jG9OxkBYk2fvQrEMYWVdRI9xg0OpXimr/view?usp=sharing)
 
 ### Sprint retrospective
 I meeting si sono rivelati importanti per il conseguimento della metodologia agile-scrum al fine di rilasciare la prima release funzionale. La dislocazione logistica dei membri del gruppo, ha fatto sì che alcune volte due di noi si trovassero in presenza per lavorare sul progetto, mentre il terzo lavorasse da remoto. Nonostante ciò, grazie all’utilizzo di piattaforme per la comunicazione in tempo reale, ogni membro del gruppo ha lavorato sempre in parallelo con gli altri.
