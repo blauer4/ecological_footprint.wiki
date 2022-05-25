@@ -39,6 +39,9 @@ Riportiamo inoltre per completezza la stima della capacità e delle velocity del
 | Stima della velocity del gruppo: | 72 ore  |
 
 ### Test cases
+HUMAN TESTING
+TESTING DI una feature fatta da un altro membro del team
+Boundary cases analysis e classi di equivalenza
 Si è deciso di utilizzare una tecnica del tipo black-box: in questo scenario non ci si concentra sul codice scritto (si cerca di “dimenticare” il funzionamento del programma in se’), bensì si prende il prodotto e si vanno a testare i casi limite in cui il prodotto non si comporta come ci si aspetta. La chiave di questa metodologia è testare tutti i possibili input in modo esaustivo, in particolare si definisce un numero finito di partizioni di equivalenza che possono andare a rappresentare la totalità degli input che si prendono in considerazione.
 
 Si riporta di seguito il link al documento con i [Test cases](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
