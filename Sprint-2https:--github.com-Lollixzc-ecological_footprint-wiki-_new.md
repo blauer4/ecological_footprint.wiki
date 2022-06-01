@@ -3,7 +3,9 @@ L'obiettivo principale di questo secondo sprint è aggiornare la nostra web-app 
 Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo. In particolare la seconda versione dell'app presetera' delle feature social che permetteranno agli utenti di interagire con i conoscenti sapendo il loro username. 
 Le feature principali aggiunte in questa fase saranno:
 * aggiunta e rimozione di "follow"
-* visualizzazione statistiche e classifiche in base ai punteggi dell'impronta ecologica
+* gestione del profilo utente
+* visualizzazione statistiche 
+* visualizzare classifiche in base ai punteggi dell'impronta ecologica
 * visione di tips per migliorare il proprio stile di vita
 
 ### Sprint planning
