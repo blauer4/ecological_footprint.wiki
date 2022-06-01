@@ -6,7 +6,7 @@ Le feature principali aggiunte in questa fase saranno:
 * visualizzazione statistiche e classifiche in base ai punteggi dell'impronta ecologica
 * visione di tips per migliorare il proprio stile di vita
 
-### Sprint planning => QUESTO E' INVARIATO?
+### Sprint planning
 Come per lo sprint 1, lo sprint planning è stata la prima fase verso l'inizio del secondo sprint. Esso ci ha permesso di definire
 * Il Goal dello sprint, ovvero quale deve essere il risultato al termine di questo sprint
 * Lo Sprint backlog. In questa fase si è passati dal Product backlog generato nelle fasi precedenti allo Sprint backlog. 
@@ -34,6 +34,7 @@ Riportiamo inoltre per completezza la stima della capacità e delle velocity del
 La fase di testing e' stata effettuata tramite una metodologia di black-box (utilizzando la libreria di supertest) e human testing. 
 E' stato fondamentale che il membro del gruppo che ha sviluppato il codice non abbia effettutato esso stesso il testing sulla stessa feature: si presuppone quindi un "controllo incrociato" tra lo sviluppatore e il tester.
 Di seguito si riporta la tabella contenente i test cases e gli esiti sia per il testing via codice che human testing, per entrambi gli sprint. 
+
 [Test Cases](https://docs.google.com/spreadsheets/d/1DcSxefStWxsf6fhgjlK89tW7iqbTw079K_4_vfJeV1U/edit#gid=0)
 
 #### Testing con supetest
@@ -48,19 +49,20 @@ Il testing e' avvenuto anche tramite human testing: in particolare nei casi in c
 
 ### Sprint review
 All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. 
+Nella revisione finale a luce della seconda release, si puo' affermare che sono state sviluppate quasi la totalita' delle user stories previste. L'unica user story che non e' stata soddisfatta e' quella che riguarda la scelta della lingua: come specificato sopra, il team ha sottostimato il tempo necessario per implementare questa feature e ha preferito implementare l'applicazione in lingua inglese. 
+Anche in fase di develop, sono state modificate alcume API per un corretto e piu' facile sviluppo dell'applicazione:
+* per l'utente sono stati aggiunti un campo intero per conservare mano a mano l'impatto totale dell'utente e una losta di id_utente che rappresenta la lista degli utenti "seguiti" dal soggetto.
+... ALTRO??
 
-
-Nella revisione del software si è notato che alcune scelte potevano essere semplificate per avere un controllo più semplice dell’inserimento degli input. 
-Si è scelto durante lo sprint di spostare alcune user stories per favorirne altre in modo da avere un prodotto utilizzabile per la fine del primo sprint. 
-Ad esempio si è preferito evitare alcuni aspetti grafici come la responsività per il prossimo sprint, in modo da concentrarsi più sulle funzionalità del backend. La grafica è stata quindi pensata solo per uno schermo grande in questo sprint, per poi andare ad adattarla nello sprint finale. Di fatto per tutto il processo ha seguito i vari punti del manifesto Agile. In particolare vista l’ultima scelta di rimandare alcuni aspetti e funzionalità al prossimo sprint è stata dettata dalla stima della capacità e conseguente velocity del team, ma anche dal seguente punto del manifesto Agile: “Individuals and interactions over processes and tools”
+Gli aspetti grfici che sono stati spostati dal primo al secondo sprint come la responsività sono stati portati a termine correttamente: la grafica e' stata adattata anche a schermi ridotti. Di fatto per tutto il processo ha seguito i vari punti del manifesto Agile.
 
 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
-Al fine di rispettare gli obiettivi che ci siamo dati per questo primo sprint, si è deciso di diminuire l'importanza di alcune user stories:
-* quelle riguardanti l'_interazione tra gli utenti_. Questo permetterà di sviluppare una release di base di _Ecological Footprint_ che avrà come primo obiettivo il calcolo personale dell'impatto ambientale;
-* l'_aspetto social_ della web app verrà implementata in un secondo momento;
-* in linea con il Goal che ci siamo dati, anche l'importanza della _modifica del profilo_ è stata diminuita per dare più rilievo alle funzionalità di base che permettono il calcolo dell'impronta ecologica. 
+Eccetto la user story riguardante la funzionalita' linguistica, tutte le user stories sono state portate a termine. Questa user story non era definita come quella a priorita' minore, tuttavia e' stata l'unica tralasciata a seguito di un'analisi della sua utilita' nel funzionamento dell'applicazione in conftonto alle altre. Le user stories 20 e 21 (responsiveness) impediscono talvolta il corretto utilizzo dell'applicazione o comunque la facilita' di utilizzo, sviluppando inveve l'applicazione in lingua inglese si e' deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
+Si riporta il product backlog aggiornato dopo tale considerazione.
+
+
 
 Tali modifiche sono visualizzabili nel [Product Backlog aggiornato nella Milestone #6](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
