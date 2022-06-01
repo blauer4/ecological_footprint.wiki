@@ -60,16 +60,13 @@ Gli aspetti grfici che sono stati spostati dal primo al secondo sprint come la r
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
 Eccetto la user story riguardante la funzionalita' linguistica, tutte le user stories sono state portate a termine. Questa user story non era definita come quella a priorita' minore, tuttavia e' stata l'unica tralasciata a seguito di un'analisi della sua utilita' nel funzionamento dell'applicazione in conftonto alle altre. Le user stories 20 e 21 (responsiveness) impediscono talvolta il corretto utilizzo dell'applicazione o comunque la facilita' di utilizzo, sviluppando inveve l'applicazione in lingua inglese si e' deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
-Si riporta il product backlog aggiornato dopo tale considerazione.
 
-
-
-Tali modifiche sono visualizzabili nel [Product Backlog aggiornato nella Milestone #6](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+Tali modifiche sono visualizzabili nel [Product Backlog aggiornato nella Milestone #6](https://www.youtube.com/watch?v=dQw4w9WgXcQ) UPDATE!
 
 ### Sprint retrospective
-I meeting si sono rivelati importanti per il conseguimento della metodologia agile-scrum al fine di rilasciare la prima release funzionale. La dislocazione logistica dei membri del gruppo, ha fatto sì che alcune volte due di noi si trovassero in presenza per lavorare sul progetto, mentre il terzo lavorasse da remoto. Nonostante ciò, grazie all’utilizzo di piattaforme per la comunicazione in tempo reale, ogni membro del gruppo ha lavorato sempre in parallelo con gli altri.
+I meeting si sono rivelati importanti per il conseguimento della metodologia agile-scrum al fine di rilasciare la seconda e ultima release funzionale. Come per il primo sprint, la dislocazione logistica dei membri del gruppo, ha fatto sì che alcune volte due di noi si trovassero in presenza per lavorare sul progetto, mentre il terzo lavorasse da remoto. Nonostante ciò, grazie all’utilizzo di piattaforme per la comunicazione in tempo reale, ogni membro del gruppo ha lavorato spesso in parallelo con gli altri.
 
-La divisione del numero delle user stories tra il primo e secondo sprint è stata dettata dalla disponibilità dei membri del gruppo: ognuno ha messo in evidenza i propri impegni personali in previsione dei periodi di sprint per riuscire a trovare un equilibrio che permetta la conclusione del progetto nei tempi previsti.
+La divisione del numero delle user stories tra il primo e secondo sprint è stata dettata dalla disponibilità dei membri del gruppo: ognuno ha messo in evidenza i propri impegni personali in previsione dei periodi di sprint per riuscire a trovare un equilibrio che permetta la conclusione del progetto nei tempi previsti. Avendo ora concluso il secondo sprint, si nota che la divisione delle user stories e' stata sensata e per lo piu' corretta.
 
 In generale, il gruppo ha lavorato bene seguendo i principi della metodologia agile, non abbiamo rilevato particolari criticità nel conseguimento del progetto: essendo un gruppo di studenti che ha precedentemente lavorato insieme per altri corsi universitari, si apprezza la coesione e l’equilibrio del gruppo, generalmente senza attriti tra i componenti.
 
