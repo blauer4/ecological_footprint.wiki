@@ -1,53 +1,55 @@
 ### Goal
-L'obiettivo principale del primo sprint è ottenere una web-app di base che permetta di calcolare in modo basilare l'impatto giornaliero del singolo utente.
-Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo sprint. In particolare la seconda versione dell'app presetera' delle feature social che permetteranno agli utenti di interagire con i conoscenti sapendo il loro username. 
+L'obiettivo principale di questo secondo è aggiornare la nostra web-app in mod che sia possibile interagire con altri utenti e visualizzare delle statistiche e classifiche piu' avanzate.
+Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo. In particolare la seconda versione dell'app presetera' delle feature social che permetteranno agli utenti di interagire con i conoscenti sapendo il loro username. 
 Le feature principali aggiunte in questa fase saranno:
 * aggiunta e rimozione di "follow"
-* rimozione dei "follower"
 * visualizzazione statistiche e classifiche in base ai punteggi dell'impronta ecologica
-* visione di popup dedicati ai tips per migliorare il proprio stile di vita
+* visione di tips per migliorare il proprio stile di vita
 
 ### Sprint planning => QUESTO E' INVARIATO?
-Lo sprint planning è stata la prima fase verso l'inizio del secondo sprint. Esso ci ha permesso di definire
+Come per lo sprint 1, lo sprint planning è stata la prima fase verso l'inizio del secondo sprint. Esso ci ha permesso di definire
 * Il Goal dello sprint, ovvero quale deve essere il risultato al termine di questo sprint
 * Lo Sprint backlog. In questa fase si è passati dal Product backlog generato nelle fasi precedenti allo Sprint backlog. 
-  * il Product owner impersonato da un membro del team ha descritto una user story alla volta
-  * Il team al termine della descrizione del Product owner ha posto delle domande riguardanti le user story, al fine di rimuovere ogni briciolo di ambiguità.
-  * Sfruttando la tecnica del Planning Poker ogni membro fornisce una stima in story points
-  * Le stime vengono discusse dai membri del team, fornendo delle motivazioni valide che portano al consenso dell’intero team
-  * Raggiunto il consenso si è proceduto ad analizzare le user stories successive.
-* la stima della capacità del team in termini di ore e la conseguente stima della velocità: per questo sprint si è stimato che la velocity del team sia pari al 70% della capacità del team
-  * la stima delle singole task è effettuata in termini di ore sfruttando le metodologia `Commitment-driven`
-* l’orario e il luogo dei daily scrum meeting 
+* la stima della capacità del team in termini di ore e la conseguente stima della velocità: per questo sprint si è stimato che la velocity del team sia pari al 69% della capacità del team, dato derivante dal focus factor dello sprint 1 (vedi Stima della capacità e della velocity)
+* l’orario e il luogo dei daily scrum meeting rimangono invariate rispetto al primo sprint.
 
 Durante l’intero Sprint planning il team non ha subito influenze da parte di persone esterne.
 
 ##### Planning Poker
-Riportiamo nella seguente tabella le stime in story points per la colonna “Estimate” del Product Backlog. Tali stime sono state eseguite sfruttando la tecnica del Planning Poker, dove ogni membro ha messo sul tavolo una carta coperta contenente la propria idea di story points da assegnare ad ogni user stories. Dopo aver scoperto le carte per ogni user story i membri del gruppo hanno cercato di esporre uno alla volta le motivazioni dietro ad ogni stima, per poi giungere ad un compromesso comune. Il risultato dell’applicazione del Planning Poker è visibile nella seguente tabella.
-
+Come per lo sprint 1, la stima degli story points e' avvenuta tramite planning poker. Riportiamo il documento citato anche per lo sprint 1 aggiornato.
 [Planning Poker Spreadsheet](https://docs.google.com/spreadsheets/d/1ZsagHvkEywKgXznf8OtSIWYqqPrmKsQrRjoeUyt-5_g/edit?usp=sharing)
 
 ##### Sprint Backlog
-Riportiamo il link allo [Spreadsheet Google](https://www.youtube.com/watch?v=dQw4w9WgXcQ) contenente lo Sprint Backlog.
-Come si evince dal burndown chart, il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi.
+Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheets/d/1Pf8crqO318V_Xpf3Zlb7GLUxrjg5vzVw1Fmpyg304ME/edit?usp=sharing) contenente lo Sprint Backlog.
+Come si evince dal burndown chart, il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi. Nonostante cio', una user story, select_language, non e' stata portata a compimento. Questo deriva dal fatto che il team ha sottostimato la difficolta' di questa user story, la web-app e' stata compumque svoluppata in lingua inglese per sopperire al problema di compatibilita' linguistica.
 
 ##### Stima della capacità e della velocity
-Riportiamo inoltre per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 105 ore e una conseguente velocity pari al fosuc factor dello sprint 1, ovvero il 69.4% di 105 ore, ovvero 72 ore. 
+Riportiamo inoltre per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 105 ore e una conseguente velocity pari al focus factor dello sprint 1, ovvero il 69.4% di 105 ore che corrispondono a 72 ore. 
 
 | Stima della capacità del gruppo: | 105 ore |
 |----------------------------------|---------|
 | Stima della velocity del gruppo: | 72 ore  |
 
 ### Test cases
-HUMAN TESTING
-TESTING DI una feature fatta da un altro membro del team
-Boundary cases analysis e classi di equivalenza
-Si è deciso di utilizzare una tecnica del tipo black-box: in questo scenario non ci si concentra sul codice scritto (si cerca di “dimenticare” il funzionamento del programma in se’), bensì si prende il prodotto e si vanno a testare i casi limite in cui il prodotto non si comporta come ci si aspetta. La chiave di questa metodologia è testare tutti i possibili input in modo esaustivo, in particolare si definisce un numero finito di partizioni di equivalenza che possono andare a rappresentare la totalità degli input che si prendono in considerazione.
+La fase di testing e' stata effettuata tramite una metodologia di black-box (utilizzando la libreria di supertest) e human testing. 
+E' stato fondamentale che il membro del gruppo che ha sviluppato il codice non abbia effettutato esso stesso il testing sulla stessa feature: si presuppone quindi un "controllo incrociato" tra lo sviluppatore e il tester.
+Di seguito si riporta la tabella contenente i test cases e gli esiti sia per il testing via codice che human testing, per entrambi gli sprint. 
+[Test Cases](https://docs.google.com/spreadsheets/d/1DcSxefStWxsf6fhgjlK89tW7iqbTw079K_4_vfJeV1U/edit#gid=0)
 
-Si riporta di seguito il link al documento con i [Test cases](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
+#### Testing con supetest
+I testing attraverso la libreria di supertest sono riportati all'interno della repository. Ogni unit test che e' stata eseguita ha dato l'esito atteso. Il testing ha portato alla luce delle vulnerabilita' e dei bug che durante la fase di develop erano state nascoste: i membri del team hanno sistemato di volta in volta il codice per la realizzazione di un prodotto funzionante. 
+I test tramite questa libreria si sono concentrati sulle richieste alle API e il controllo del codice restituito da queste.
+Al fine di produrre un numero sensato di test cases, ci si e' concentrati su boundary cases e classi di equivalenza: sostanzialemnte si definiscono insiemi di input che possono essere testati simultaneamente quando si suppone che il sistema gestisca la richiesta con lo stesso errore. 
+Ad esempio, in fase di registrazione, nel momento in cui un campo risulta obbligatorio ma non compilato viene restutiuto un certo errore, ma lo stesso per ogni campo: da qui e' possibile realizzare una classe di equivalenza in cui ogni campo risulta vuoto.
+
+#### Human testing
+Il testing e' avvenuto anche tramite human testing: in particolare nei casi in cui si verifica l'aggiornamento in tempo reale di alcuni parametri visualizzati a livello di UI, i membri del team hanno verificato che accadesse immedesimandosi nell'utente.
+
 
 ### Sprint review
 All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. 
+
+
 Nella revisione del software si è notato che alcune scelte potevano essere semplificate per avere un controllo più semplice dell’inserimento degli input. 
 Si è scelto durante lo sprint di spostare alcune user stories per favorirne altre in modo da avere un prodotto utilizzabile per la fine del primo sprint. 
 Ad esempio si è preferito evitare alcuni aspetti grafici come la responsività per il prossimo sprint, in modo da concentrarsi più sulle funzionalità del backend. La grafica è stata quindi pensata solo per uno schermo grande in questo sprint, per poi andare ad adattarla nello sprint finale. Di fatto per tutto il processo ha seguito i vari punti del manifesto Agile. In particolare vista l’ultima scelta di rimandare alcuni aspetti e funzionalità al prossimo sprint è stata dettata dalla stima della capacità e conseguente velocity del team, ma anche dal seguente punto del manifesto Agile: “Individuals and interactions over processes and tools”
