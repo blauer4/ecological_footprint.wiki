@@ -1,6 +1,6 @@
 ### Goal
 L'obiettivo principale di questo secondo sprint è aggiornare la nostra web-app in modo che sia possibile interagire con altri utenti e visualizzare delle statistiche e classifiche piu' avanzate.
-Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo. In particolare la seconda versione dell'app presetera' delle feature social che permetteranno agli utenti di interagire con i conoscenti sapendo il loro username. 
+Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo. 
 Le feature principali aggiunte in questa fase saranno:
 * aggiunta e rimozione di "follow"
 * gestione del profilo utente
@@ -23,17 +23,17 @@ Come per lo sprint 1, la stima degli story points e' avvenuta tramite planning p
 
 ##### Sprint Backlog
 Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheets/d/1Pf8crqO318V_Xpf3Zlb7GLUxrjg5vzVw1Fmpyg304ME/edit?usp=sharing) contenente lo Sprint Backlog.
-Come si evince dal burndown chart, il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi. Nonostante cio', una user story, select_language, non e' stata portata a compimento. Questo deriva dal fatto che il team ha sottostimato la difficolta' di questa user story, la web-app e' stata compumque svoluppata in lingua inglese per sopperire al problema di compatibilita' linguistica.
+Come si evince dal burndown chart, anche per questo secondo il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi. Nonostante cio', una user story, select_language, non e' stata portata a compimento. Questo deriva dal fatto che il team ha sottostimato la difficolta' di questa user story, la web-app e' stata compumque sviluppata in lingua inglese per sopperire al problema di compatibilita' linguistica.
 
 ##### Stima della capacità e della velocity
-Riportiamo inoltre per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 105 ore e una conseguente velocity pari al focus factor dello sprint 1, ovvero il 69.4% di 105 ore che corrispondono a 72 ore. 
+Riportiamo per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 105 ore e una conseguente velocity pari al focus factor dello sprint 1, ovvero il 69.4% di 105 ore che corrispondono a 72 ore. 
 
 | Stima della capacità del gruppo: | 105 ore |
 |----------------------------------|---------|
 | Stima della velocity del gruppo: | 72 ore  |
 
 ### Test cases
-La fase di testing e' stata effettuata tramite una metodologia di black-box (utilizzando la libreria di supertest) e human testing. 
+La fase di testing e' stata effettuata tramite una metodologia combinata tra, black-box, white box (utilizzando la libreria di supertest) e human testing. 
 E' stato fondamentale che il membro del gruppo che ha sviluppato il codice non abbia effettutato esso stesso il testing sulla stessa feature: si presuppone quindi un "controllo incrociato" tra lo sviluppatore e il tester.
 Di seguito si riporta la tabella contenente i test cases e gli esiti sia per il testing via codice che human testing, per entrambi gli sprint. 
 
@@ -43,7 +43,7 @@ Di seguito si riporta la tabella contenente i test cases e gli esiti sia per il 
 I testing attraverso la libreria di supertest sono riportati all'interno della repository. Ogni unit test che e' stata eseguita ha dato l'esito atteso. Il testing ha portato alla luce delle vulnerabilita' e dei bug che durante la fase di develop erano state nascoste: i membri del team hanno sistemato di volta in volta il codice per la realizzazione di un prodotto funzionante. 
 I test tramite questa libreria si sono concentrati sulle richieste alle API e il controllo del codice restituito da queste.
 Al fine di produrre un numero sensato di test cases, ci si e' concentrati su boundary cases e classi di equivalenza: sostanzialemnte si definiscono insiemi di input che possono essere testati simultaneamente quando si suppone che il sistema gestisca la richiesta con lo stesso errore. 
-Ad esempio, in fase di registrazione, nel momento in cui un campo risulta obbligatorio ma non compilato viene restutiuto un certo errore, ma lo stesso per ogni campo: da qui e' possibile realizzare una classe di equivalenza in cui ogni campo risulta vuoto.
+Ad esempio, in fase di registrazione, nel momento in cui un campo risulta obbligatorio ma non compilato viene restutiuto un certo errore ed e' sempre lo stesso per ogni campo: da qui e' possibile realizzare una classe di equivalenza in cui ogni campo risulta vuoto.
 
 #### Human testing
 Il testing e' avvenuto anche tramite human testing: in particolare nei casi in cui si verifica l'aggiornamento in tempo reale di alcuni parametri visualizzati a livello di UI, i membri del team hanno verificato che accadesse immedesimandosi nell'utente.
@@ -61,9 +61,9 @@ Gli aspetti grfici che sono stati spostati dal primo al secondo sprint come la r
 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
-Eccetto la user story riguardante la funzionalita' linguistica, tutte le user stories sono state portate a termine. Questa user story non era definita come quella a priorita' minore, tuttavia e' stata l'unica tralasciata a seguito di un'analisi della sua utilita' nel funzionamento dell'applicazione in conftonto alle altre. Le user stories 20 e 21 (responsiveness) impediscono talvolta il corretto utilizzo dell'applicazione o comunque la facilita' di utilizzo, sviluppando inveve l'applicazione in lingua inglese si e' deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
+Eccetto la user story riguardante la funzionalita' linguistica, tutte le user stories sono state portate a termine. Nonostante questa user story non fosse quella a priorita' minore, e' stata l'unica tralasciata a seguito di un'analisi della sua utilita' nel funzionamento dell'applicazione in conftonto alle altre. Se le user stories 20 e 21 (responsiveness) fossero state traslasciate, sarebbe talvolta stato impedito il corretto utilizzo dell'applicazione o comunque la facilita' di utilizzo. Sviluppando invece l'applicazione in lingua inglese si e' deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
 
-Tali modifiche sono visualizzabili nel [Product Backlog aggiornato nella Milestone #6](https://www.youtube.com/watch?v=dQw4w9WgXcQ) UPDATE!
+Il product backlog aggiornato e' dispobibile al seguente link: [Product Backlog aggiornato nella Milestone #6](https://docs.google.com/spreadsheets/d/1N57MU4uEJr6PoL5IYy6poAwqbvZhe2RpSq7b3f1eMp8/edit?usp=sharing)
 
 ### Sprint retrospective
 I meeting si sono rivelati importanti per il conseguimento della metodologia agile-scrum al fine di rilasciare la seconda e ultima release funzionale. Come per il primo sprint, la dislocazione logistica dei membri del gruppo, ha fatto sì che alcune volte due di noi si trovassero in presenza per lavorare sul progetto, mentre il terzo lavorasse da remoto. Nonostante ciò, grazie all’utilizzo di piattaforme per la comunicazione in tempo reale, ogni membro del gruppo ha lavorato spesso in parallelo con gli altri.
