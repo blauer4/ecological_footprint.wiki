@@ -10,8 +10,18 @@ Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository d
 
 Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. Si rimanda all README per il link di Heroku utilizzato per il deploy della nostra applicazione.
 
-#### stack tecnologico utilizzato
-WTF
+#### Stack tecnologico utilizzato
+Nell'applicazione si sono utilizzate le seguenti tecnologie:
+- Backend:
+  - **Node.JS** con i seguenti pacchetti utilizzati:
+    - Mongoose: per comunicare con mongoDB tramite Node.JS in modo semplificato
+    - ExpressJS: per fare routing delle api in modo semplice
+    - Jest: per il testing dell'applicazione
+    - Supertest: per il testing dell'applicazione
+  - **MongoDB** come database
+  - **Heroku** come piattaforma di deploy finale
+- Frontend:
+  - **Bootstrap** v5.1.3 per una grafica semplificata
 
 ### Conclusioni
 Alla conclusione del secondo sprint e dell'intero progetto, possiamo dire di avere imparato a utilizzare la metodologia agile in collaborazione al metodo scrum e sono stati colti a pieno i punti di forza di tale combinazione. 
