@@ -6,17 +6,6 @@ Per la realizzazione di questo progetto, a completamento della metodologia Agile
 
 Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con le corrispondenti Github Action** in cui ogni componente ha collabortao attivamente. 
 
-Durante questo secondo sprint sono stati aggiunti i seguenti branch:
-* `feature/follow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di cercare tra gli utenti della web app conoscenti a partire dal nome utente ed eventualemnte aggiungerli agli amici
-* `feature/follower_stats`, qui e' stata implementata la ononima user story, lo scopo del branch e' di visualizzare una classifica tra i conoscenti aggiunti ai propri amici in base ai valori di impatto ambientale inseriti
-* `feature/input_sanitization`, qui e' stata implementata una feature non desctritta come user story: CIAO FABRI SE LEGGI COMPLETA TU :)  
-* `feature/responsivness`, qui e' stata implementata i requisiti non funzionali rappresentati come user sories 20 e 21: lo scopo del branch e' di migliorare l'interfaccia UI in modo che possa essere veloce e responsiva anche per schermi di ridotte dimensioni, compresi gli schermi di dispositivi mobili. Questo aumenta la fuibilita' del prodotto.
-* `feature/testing`, qui sono stati implementati i test case di user stories facenti parte sia del primo sprint che del secondo. 
-* `feature/tips`, qui e' stata implementata la ononima user story, lo scopo del branch e' di far visualizzare all'utente consigli per migliorare il proprio stile di vita.
-* `feature/unfollow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di eliminate gli utenti presenti nella lista degli amici nel caso siano stati inseriti per errore
-* `feature/user_profile`qui,  e' stata implementata la ononima user story, lo scopo del branch e' di dare all'utente la possibilita' di visualizzare in maniera facile ed immediata il proprio profilo - compresi gli amici - e di poterne modificare i contenuti.
-* `feature/user_profile_UI`, qui e' stata implementata la ononima user story, insieme al branch descritto appena sopra:  lo scopo del branch e' di realizazre un'intrerfaccia congrua a quanto viene implementato nel branch `feature/user_profile` 
-
 Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. Si rimanda all README per il link di Heroku utilizzato per il deploy della nostra applicazione.
 
 #### stack tecnologico utilizzato
