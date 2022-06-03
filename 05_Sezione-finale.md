@@ -1,10 +1,12 @@
 ### Deploy
 #### Diagramma infrastrutturale
-
+![structural_diagram](https://user-images.githubusercontent.com/56732985/171873413-67f4f863-d349-4115-b7ae-eaa0dfc94aac.png)
+Il nostro sito si è attenuto alla struttura proposta in sede di lezione. Il framework di riferimento per lo sviluppo della UI è stato scelto in bootstrap per via delle semplicità ed immediatezza di utilizzo, ed anche perché le pagine create sono state create tutte staticamente, visto la modesta quantità di pagine prodotte. Inoltre bootstrap offre un supporto per la responsività "out of the box", facilitando il lavoro ai sviluppatori. 
+Per quanto riguarda lo sviluppo del web-service si è utilizzato node.Js, come indicato a lezione, collegandolo ad un database mongoDB.
 #### CI/CD 
 Per la realizzazione di questo progetto, a completamento della metodologia Agile e Scrum, e' stata utilizzata la pratica di CI/CD, ovvero _contiuous integration_ e _continuous delivery_. La combinazione di queste pratiche permette forza la coesistenza tra sviluppo, testing e deployment, facendo si' che possa essere rilasciato un prodotto funzionale anche se solamente parziale. La combinazione tra CI e DC permette anche di avere un controllo piu' ampio del prodotto, collaborando all'individuazione di vulnerabilita' o bug che potrebbero mettere in crisi il sistema se scoperti tardivamente.
 
-Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con le corrispondenti Github Action** in cui ogni componente ha collabortao attivamente. 
+Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con le corrispondenti Github Action** in cui ogni componente ha collaborato attivamente. 
 
 Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. Si rimanda all README per il link di Heroku utilizzato per il deploy della nostra applicazione.
 
