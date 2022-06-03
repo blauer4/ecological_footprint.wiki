@@ -40,7 +40,6 @@ Per completezza riportiamo la descrizione di tutti i branch utilizzati durante l
 Durante questo secondo sprint sono stati aggiunti i seguenti branch:
 * `feature/follow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di cercare tra gli utenti della web app conoscenti a partire dal nome utente ed eventualemnte aggiungerli agli amici
 * `feature/follower_stats`, qui e' stata implementata la ononima user story, lo scopo del branch e' di visualizzare una classifica tra i conoscenti aggiunti ai propri amici in base ai valori di impatto ambientale inseriti
-* `feature/input_sanitization`, qui e' stata implementata una feature non desctritta come user story: CIAO FABRI SE LEGGI COMPLETA TU :)  
 * `feature/responsivness`, qui e' stata implementata i requisiti non funzionali rappresentati come user sories 20 e 21: lo scopo del branch e' di migliorare l'interfaccia UI in modo che possa essere veloce e responsiva anche per schermi di ridotte dimensioni, compresi gli schermi di dispositivi mobili. Questo aumenta la fuibilita' del prodotto.
 * `feature/testing`, qui sono stati implementati i test case di user stories facenti parte sia del primo sprint che del secondo. 
 * `feature/tips`, qui e' stata implementata la ononima user story, lo scopo del branch e' di far visualizzare all'utente consigli per migliorare il proprio stile di vita.
