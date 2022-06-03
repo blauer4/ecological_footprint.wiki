@@ -16,7 +16,7 @@ La strategia di branching utilizzata seguirà la strategia proposta in aula di "
 * Il branch `develop` sarà utilizzato per lo sviluppo di codice e di funzionalità "veloci", che non necessitano la creazione di un branch a se stante
 * Le nuove feature di una certa valenza verranno create su un branch `feauture/feauture_name` dove `feauture_name` è il nome della funzionalità che si andrà a sviluppare.
 
-##### Branch
+##### Branch - Sprint 1
 Per completezza riportiamo la descrizione di tutti i branch utilizzati durante la stesura di questo progetto
 * `main` : branch principale dedicato unicamente al rilascio di prototipi funzionanti al termine di ogni sprint
 * `develop` : dedicato allo sviluppo di codice che vista la valenza non necessità di un branch dedicato. Questo branch servirà per fare i merge delle varie feature (ogni feature farà merge col branch develop) 
@@ -35,6 +35,18 @@ Per completezza riportiamo la descrizione di tutti i branch utilizzati durante l
 * `feauture/new_food_insertion` : branch relativo alle task della user story `new_food_insertion`
 * `feauture/vehicles` : branch utilizzato per la scrittura dell'API Rest per il solo listaggio dei veicoli presenti nel sistema
 * `feauture/materials` : branch utilizzato per la scrittura dell'API Rest per il solo listaggio dei tipi di immondizia presenti nel sistema
+
+##### Branch - Sprint 2
+Durante questo secondo sprint sono stati aggiunti i seguenti branch:
+* `feature/follow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di cercare tra gli utenti della web app conoscenti a partire dal nome utente ed eventualemnte aggiungerli agli amici
+* `feature/follower_stats`, qui e' stata implementata la ononima user story, lo scopo del branch e' di visualizzare una classifica tra i conoscenti aggiunti ai propri amici in base ai valori di impatto ambientale inseriti
+* `feature/input_sanitization`, qui e' stata implementata una feature non desctritta come user story: CIAO FABRI SE LEGGI COMPLETA TU :)  
+* `feature/responsivness`, qui e' stata implementata i requisiti non funzionali rappresentati come user sories 20 e 21: lo scopo del branch e' di migliorare l'interfaccia UI in modo che possa essere veloce e responsiva anche per schermi di ridotte dimensioni, compresi gli schermi di dispositivi mobili. Questo aumenta la fuibilita' del prodotto.
+* `feature/testing`, qui sono stati implementati i test case di user stories facenti parte sia del primo sprint che del secondo. 
+* `feature/tips`, qui e' stata implementata la ononima user story, lo scopo del branch e' di far visualizzare all'utente consigli per migliorare il proprio stile di vita.
+* `feature/unfollow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di eliminate gli utenti presenti nella lista degli amici nel caso siano stati inseriti per errore
+* `feature/user_profile`qui,  e' stata implementata la ononima user story, lo scopo del branch e' di dare all'utente la possibilita' di visualizzare in maniera facile ed immediata il proprio profilo - compresi gli amici - e di poterne modificare i contenuti.
+* `feature/user_profile_UI`, qui e' stata implementata la ononima user story, insieme al branch descritto appena sopra:  lo scopo del branch e' di realizazre un'intrerfaccia congrua a quanto viene implementato nel branch `feature/user_profile` 
 
 ##### Conclusioni strategia di branching
 La strategia di branching utilizzata ci ha permesso di avere il pieno controllo della repository in un clima di sviluppo basato sulla metodologia SCRUM: la gestione dei conflitti che spesso possono crearsi nell'aggiunta di commit da più membri del team ci è risultata alquanto semplice per via dell'utilizzo di questa strategia. 
