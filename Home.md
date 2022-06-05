@@ -12,7 +12,7 @@ Nel dettaglio l’applicazione dovrà permettere all’utente di:
 * aggiungere o rimuovere “amici” (altri utenti del servizio) in modo da condividere i dati raccolti con conoscenti nella vita reale;
 * visionare i dati statistici personali riguardanti il proprio impatto ambientale rapportato a quello degli amici (utenti dell’applicazione) e visualizzare uno storico dei propri record;
 * ricevere consigli sul come ridurre l’impatto ecologico quando viene inserita un’attività;
-* personalizzare il proprio profilo permettendo la scelta di un nome utente e un’immagine di profilo.
+* personalizzare il proprio profilo permettendo la modifica dei campi.
 
 ### Links
 * [GitHub repository](https://github.com/Lollixzc/ecological_footprint)
