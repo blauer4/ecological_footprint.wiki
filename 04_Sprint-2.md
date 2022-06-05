@@ -1,8 +1,8 @@
 ### Goal
 La definizione del Goal dello Sprint è una parte importante svolta grazie alla comunicazione tra il Product Owner e il team. Il corretto sviluppo della metodologia Agile di fatto si baserà su questo obiettivo fissato.
 
-L'obiettivo principale di questo secondo sprint è aggiornare la nostra web-app in modo che sia possibile interagire con altri utenti e visualizzare delle statistiche e classifiche piu' avanzate.
-Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo. 
+L'obiettivo principale di questo secondo sprint è aggiornare la nostra web-app in modo che sia possibile interagire con altri utenti, visualizzare statistiche e classifiche più avanzate.
+Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementate durante il primo. 
 Le feature principali aggiunte in questa fase saranno:
 * aggiunta e rimozione di "follow"
 * gestione del profilo utente
@@ -28,7 +28,7 @@ Il team, attraverso la discussione con il Product Owner seleziona le user storie
 Ogni user story presa dal Product Backlog viene suddivisa in task, al fine di pianificare al meglio il lavoro necessario per creare un increment che soddisfi la definition of done. Tutto ciò che sarà svolta nello sprint dovrà sottostare alla definition of Done
 
 ##### Planning Poker
-Effettuare delle stime è sempre molto critico in quanto ogni stima che ogni membro del team propone, potrebbe impattare qualcun altro. È quindi importante saper effettuare delle stime corrette e ben giustificate. Fornire un numero in story points per una stima è semplice, giustificarla è un po' più difficile. Per questo come per lo Sprint 1, la stima degli story points e' avvenuta tramite la tecnica del planning poker. Ogni membro del gruppo, senza subire influenze da nessun altro ha fornito una stima in story points. Al termine di questa fase, ogni membro del team ha mostrato la propria stima, fornendo della giustificazioni. Alla fine il team dopo un'attenta discussione eseguita su ogni user story, è giunto ad un compromesso: la stima in story points della user story. Durante questa fase il Product owner risponde alle domande del team, fornendo chiarimenti a tutti i dubbi sulle singole user stories. La metodologia Agile mira ad evitare di lasciare scoperti dubbi. Qu
+Effettuare delle stime è sempre molto critico in quanto ogni stima che ogni membro del team propone, potrebbe impattare qualcun altro. È quindi importante saper effettuare delle stime corrette e ben giustificate. Fornire un numero in story points per una stima è semplice, giustificarla è un po' più difficile. Per questo come per lo Sprint 1, la stima degli story points e' avvenuta tramite la tecnica del planning poker. Ogni membro del gruppo, senza subire influenze da nessun altro ha fornito una stima in story points. Al termine di questa fase, ogni membro del team ha mostrato la propria stima, fornendo della giustificazioni. Alla fine il team dopo un'attenta discussione eseguita su ogni user story, è giunto ad un compromesso: la stima in story points della user story. Durante questa fase il Product owner risponde alle domande del team, fornendo chiarimenti a tutti i dubbi sulle singole user stories. La metodologia Agile mira ad evitare di lasciare scoperti dubbi.
 
 Riportiamo nella seguente tabella stime dei singoli membri del team, aggiornato allo Sprint 2. 
 | Id | User Story           | Compromesso | Vittoria | Fabrizio | Laurence |
