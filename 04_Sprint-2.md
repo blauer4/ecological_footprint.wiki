@@ -1,4 +1,6 @@
 ### Goal
+La definizione del Goal dello Sprint è una parte importante svolta grazie alla comunicazione tra il Product Owner e il team. Il corretto sviluppo della metodologia Agile di fatto si baserà su questo obiettivo fissato.
+
 L'obiettivo principale di questo secondo sprint è aggiornare la nostra web-app in modo che sia possibile interagire con altri utenti e visualizzare delle statistiche e classifiche piu' avanzate.
 Questo secondo sprint si pone come obiettivo l'implementazione delle user stories che non sono state implementante durante il primo. 
 Le feature principali aggiunte in questa fase saranno:
@@ -16,6 +18,14 @@ Come per lo sprint 1, lo sprint planning è stata la prima fase verso l'inizio d
 * l’orario e il luogo dei daily scrum meeting rimangono invariate rispetto al primo sprint.
 
 Durante l’intero Sprint planning il team non ha subito influenze da parte di persone esterne.
+
+Nello specifico durante lo Sprint planning sono stati trattati i seguenti argomenti:
+* perchè questo Sprint è di valore? e qual'è l'importanza di questo Sprint?
+La risposta a questa domanda è data dal Goal dello Sprint: il Product Owner con l'aiuto del team propone come il prodotto potrebbe aumentare il suo valore  grazie a questo Sprint. È importante sottolineare come tutto il team collabora per definire il Goal: esso darà una motivazione al valore di questo Sprint.
+* cosa si può fare in questo Sprint?
+Il team, attraverso la discussione con il Product Owner seleziona le user stories del Product Backlog da includere in questo Sprint. Questa parte può essere impegnativa, tuttavia più si procede con gli Sprint e più il Team conosce le proprie capacità, le proprie performance. 
+* come si svolgerà il lavoro scelto?
+Ogni user story presa dal Product Backlog viene suddivisa in task, al fine di pianificare al meglio il lavoro necessario per creare un increment che soddisfi la definition of done. Tutto ciò che sarà svolta nello sprint dovrà sottostare alla definition of Done
 
 ##### Planning Poker
 Come per lo sprint 1, la stima degli story points e' avvenuta tramite planning poker. Riportiamo il documento citato anche per lo sprint 1 aggiornato.
