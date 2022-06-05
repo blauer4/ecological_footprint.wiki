@@ -29,7 +29,7 @@ Ogni user story presa dal Product Backlog viene suddivisa in task, al fine di pi
 * il team ha discusso circa l'utilità della user story `select_language` e ha deciso di tralasciarla utilizzando invece un frontend interamente in lingua inglese.
 
 ##### Planning Poker
-Effettuare delle stime è sempre molto critico in quanto ogni stima che ogni membro del team propone, potrebbe impattare qualcun altro. È quindi importante saper effettuare delle stime corrette e ben giustificate. Fornire un numero in story points per una stima è semplice, giustificarla è un po' più difficile. Per questo come per lo Sprint 1, la stima degli story points è avvenuta tramite la tecnica del planning poker. Ogni membro del gruppo, senza subire influenze da nessun altro ha fornito una stima in story points. Al termine di questa fase, ogni membro del team ha mostrato la propria stima, fornendo della giustificazioni. Alla fine il team dopo un'attenta discussione eseguita su ogni user story, è giunto ad un compromesso: la stima in story points della user story. Durante questa fase il Product owner risponde alle domande del team, fornendo chiarimenti a tutti i dubbi sulle singole user stories. La metodologia Agile mira ad evitare di lasciare scoperti dubbi.
+Effettuare delle stime è sempre molto critico in quanto ogni stima che ogni membro del team propone, potrebbe impattare qualcun altro. È quindi importante saper effettuare delle stime corrette e ben giustificate. Fornire un numero in story points per una stima è semplice, giustificarla è un po' più difficile. Per questo come per lo Sprint 1, la stima degli story points è avvenuta tramite la tecnica del planning poker. Ogni membro del gruppo, senza subire influenze da nessun altro, ha fornito una stima in story points. Al termine di questa fase, ogni membro del team ha mostrato la propria stima, fornendo della giustificazioni. Alla fine il team dopo un'attenta discussione eseguita su ogni user story, è giunto ad un compromesso: la stima in story points della user story. Durante questa fase il Product owner risponde alle domande del team, fornendo chiarimenti a tutti i dubbi sulle singole user stories. La metodologia Agile mira ad evitare di lasciare scoperti dubbi.
 
 Riportiamo nella seguente tabella stime dei singoli membri del team, aggiornato allo Sprint 2. 
 | Id | User Story           | Compromesso | Vittoria | Fabrizio | Laurence |
@@ -74,11 +74,11 @@ Di seguito si riporta la tabella contenente i test cases e gli esiti sia per il 
 
 [Test Cases](https://docs.google.com/spreadsheets/d/1DcSxefStWxsf6fhgjlK89tW7iqbTw079K_4_vfJeV1U/edit#gid=0)
 
-#### Testing con supetest
+#### Testing con supertest
 I testing attraverso la libreria di supertest sono riportati all'interno della repository. Ogni unit test che è stata eseguita ha dato l'esito atteso. Il testing ha portato alla luce delle vulnerabilità e dei bug che durante la fase di develop erano state nascoste: i membri del team hanno sistemato di volta in volta il codice per la realizzazione di un prodotto funzionante. 
 I test tramite questa libreria si sono concentrati sulle richieste alle API e il controllo del codice restituito da queste.
-Al fine di produrre un numero sensato di test cases, ci si è concentrati su boundary cases e classi di equivalenza: sostanzialemnte si definiscono insiemi di input che possono essere testati simultaneamente quando si suppone che il sistema gestisca la richiesta con lo stesso errore. 
-Ad esempio, in fase di registrazione, nel momento in cui un campo risulta obbligatorio ma non compilato viene restutiuto un certo errore ed è sempre lo stesso per ogni campo: da qui è possibile realizzare una classe di equivalenza in cui ogni campo risulta vuoto.
+Al fine di produrre un numero sensato di test cases, ci si è concentrati su boundary cases e classi di equivalenza: sostanzialmente si definiscono insiemi di input che possono essere testati simultaneamente quando si suppone che il sistema gestisca la richiesta con lo stesso errore. 
+Ad esempio, in fase di registrazione, nel momento in cui un campo risulta obbligatorio ma non compilato viene restituito un certo errore ed è sempre lo stesso per ogni campo: da qui è possibile realizzare una classe di equivalenza in cui ogni campo risulta vuoto.
 
 #### Human testing
 Il testing è avvenuto anche tramite human testing: in particolare nei casi in cui si verifica l'aggiornamento in tempo reale di alcuni parametri visualizzati a livello di UI, i membri del team hanno verificato che accadesse immedesimandosi nell'utente.
@@ -88,20 +88,20 @@ Il testing è avvenuto anche tramite human testing: in particolare nei casi in c
 All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. Lo Scrum Team mostra in questa fase il risultato del proprio lavoro agli stakeholder e discute l'avanzamento verso il Product Goal. In questa fase si passa in rassegna il lavoro portato al termine durante lo Sprint.
 
 Nella revisione finale a luce della seconda release, si può affermare che sono state sviluppate quasi la totalità delle user stories previste. L'unica user story che non è stata soddisfatta è quella che riguarda la scelta della lingua: come specificato sopra, il team ha sovrastimato l'importanza di questa feature e ha preferito implementare l'applicazione in lingua inglese. 
-Anche in fase di sviluppo, sono state modificate alcume API per un corretto e più facile sviluppo dell'applicazione:
-* per l'utente sono stati aggiunti un campo intero per conservare mano a mano l'impatto totale dell'utente e una losta di id_utente che rappresenta la lista degli utenti "seguiti" dal soggetto.
+Anche in fase di sviluppo, sono state modificate alcune API per un corretto e più facile sviluppo dell'applicazione:
+* per l'utente sono stati aggiunti un campo intero per conservare mano a mano l'impatto totale dell'utente e una lista di id_utente che rappresenta la lista degli utenti "seguiti" dal soggetto.
 
-Per garantire la compatibilità con la vecchia versione risultato del primo Sprint, sono stati mantenuti gli endpoint riguardanti la versione 1. Gli aspetti grfici che sono stati spostati dal primo al secondo sprint come la responsività sono stati portati a termine correttamente: la grafica è stata adattata anche a schermi ridotti. Di fatto per tutto il processo sono stati seguiti i vari punti del manifesto Agile.
+Per garantire la compatibilità con la vecchia versione risultato del primo Sprint, sono stati mantenuti gli endpoint riguardanti la versione 1. Gli aspetti grafici che sono stati spostati dal primo al secondo sprint come la responsività sono stati portati a termine correttamente: la grafica è stata adattata anche a schermi ridotti. Di fatto per tutto il processo sono stati seguiti i vari punti del manifesto Agile.
 
 
 ### Product backlog refinement
-Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
-Eccetto la user story riguardante la funzionalità linguistica, tutte le user stories sono state portate a termine. Nonostante questa user story non fosse quella a priorità minore, è stata l'unica tralasciata a seguito di un'analisi della sua utilità nel funzionamento dell'applicazione in confronto alle altre. Se le user stories 20 e 21 (responsiveness) fossero state traslasciate, sarebbe talvolta stato impedito il corretto utilizzo dell'applicazione o comunque la facilità di utilizzo. Sviluppando invece l'applicazione in lingua inglese si è deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
+Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è osservato infatti che l'importanza di alcune user stories andava definita diversamente.
+Eccetto la user story riguardante la funzionalità linguistica, tutte le user stories sono state portate a termine. Nonostante questa user story non fosse quella a priorità minore, è stata l'unica tralasciata a seguito di un'analisi della sua utilità nel funzionamento dell'applicazione in confronto alle altre. Se le user stories 20 e 21 (responsiveness) fossero state tralasciate, sarebbe talvolta stato impedito il corretto utilizzo dell'applicazione o comunque la facilità di utilizzo. Sviluppando invece l'applicazione in lingua inglese si è deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
 
-Il product backlog aggiornato è dispobibile al seguente link: [Product Backlog aggiornato nella Milestone #6](https://docs.google.com/spreadsheets/d/1N57MU4uEJr6PoL5IYy6poAwqbvZhe2RpSq7b3f1eMp8/edit?usp=sharing)
+Il product backlog aggiornato è disponibile al seguente link: [Product Backlog aggiornato nella Milestone #6](https://docs.google.com/spreadsheets/d/1N57MU4uEJr6PoL5IYy6poAwqbvZhe2RpSq7b3f1eMp8/edit?usp=sharing)
 
 ### Sprint retrospective
-Lo Scrum Team in questa fase ispezione come è andto lo Sprint relativamente agli individui, alle interazioni, ai processi, agli strumenti ed alla propria Definition of Done. Dai punti del Manifesto Agile riportiamo infatti l'importanza dei seguenti punti:
+Lo Scrum Team in questa fase ispezione com'è andato lo Sprint relativamente agli individui, alle interazioni, ai processi, agli strumenti ed alla propria Definition of Done. Dai punti del Manifesto Agile riportiamo infatti l'importanza dei seguenti punti:
 * individui ed interazioni, piuttosto che processi e strumenti
 * software funzionante rispetto alla documentazione
 
