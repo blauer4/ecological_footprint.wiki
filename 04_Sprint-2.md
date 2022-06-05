@@ -96,7 +96,7 @@ Per garantire la compatibilità con la vecchia versione risultato del primo Spri
 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è ossservato infatti che l'importanza di alcune user stories andava definita diversamente.
-Eccetto la user story riguardante la funzionalità linguistica, tutte le user stories sono state portate a termine. Nonostante questa user story non fosse quella a priorità minore, è stata l'unica tralasciata a seguito di un'analisi della sua utilità nel funzionamento dell'applicazione in conftonto alle altre. Se le user stories 20 e 21 (responsiveness) fossero state traslasciate, sarebbe talvolta stato impedito il corretto utilizzo dell'applicazione o comunque la facilità di utilizzo. Sviluppando invece l'applicazione in lingua inglese si è deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
+Eccetto la user story riguardante la funzionalità linguistica, tutte le user stories sono state portate a termine. Nonostante questa user story non fosse quella a priorità minore, è stata l'unica tralasciata a seguito di un'analisi della sua utilità nel funzionamento dell'applicazione in confronto alle altre. Se le user stories 20 e 21 (responsiveness) fossero state traslasciate, sarebbe talvolta stato impedito il corretto utilizzo dell'applicazione o comunque la facilità di utilizzo. Sviluppando invece l'applicazione in lingua inglese si è deciso di andare incontro all'utente medio evitando lo sviluppo di quest'ultima feature. 
 
 Il product backlog aggiornato è dispobibile al seguente link: [Product Backlog aggiornato nella Milestone #6](https://docs.google.com/spreadsheets/d/1N57MU4uEJr6PoL5IYy6poAwqbvZhe2RpSq7b3f1eMp8/edit?usp=sharing)
 
@@ -109,5 +109,5 @@ I meeting si sono rivelati importanti per il conseguimento della metodologia agi
 
 La divisione del numero delle user stories tra il primo e secondo sprint è stata dettata dalla disponibilità dei membri del gruppo: ognuno ha messo in evidenza i propri impegni personali in previsione dei periodi di sprint per riuscire a trovare un equilibrio che permetta la conclusione del progetto nei tempi previsti. Avendo ora concluso il secondo sprint, si nota che la divisione delle user stories è stata sensata e per lo più corretta.
 
-In generale, il gruppo ha lavorato bene seguendo i principi della metodologia agile, non abbiamo rilevato particolari criticità nel conseguimento del progetto: essendo un gruppo di studenti che ha precedentemente lavorato insieme per altri corsi universitari, si apprezza la coesione e l’equilibrio del gruppo, generalmente senza attriti tra i componenti.
+In generale, il gruppo ha lavorato bene seguendo i principi della metodologia Agile, non abbiamo rilevato particolari criticità nel conseguimento del progetto: essendo un gruppo di studenti che ha precedentemente lavorato insieme per altri corsi universitari, si apprezza la coesione e l’equilibrio del gruppo, generalmente senza attriti tra i componenti.
 
