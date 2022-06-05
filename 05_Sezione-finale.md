@@ -18,6 +18,11 @@ Nell'applicazione si sono utilizzate le seguenti tecnologie:
     - ExpressJS: per fare routing delle api in modo semplice
     - Jest: per il testing dell'applicazione
     - Supertest: per il testing dell'applicazione
+    - Cookie-parser: per la gestione dei cookie facilitata
+    - Dotenv: per la configurazione delle variabili globali del web-service
+    - Swagger-jsdoc: per la documentazione
+    - Swagger-ui-express: per la grafica della documentazione swagger
+    - Jsonwebtoken: per la gestione della autenticazione
   - **MongoDB** come database
   - **Heroku** come piattaforma di deploy finale
 - Frontend:
