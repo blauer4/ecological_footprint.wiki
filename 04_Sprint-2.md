@@ -28,8 +28,32 @@ Il team, attraverso la discussione con il Product Owner seleziona le user storie
 Ogni user story presa dal Product Backlog viene suddivisa in task, al fine di pianificare al meglio il lavoro necessario per creare un increment che soddisfi la definition of done. Tutto ciò che sarà svolta nello sprint dovrà sottostare alla definition of Done
 
 ##### Planning Poker
-Come per lo sprint 1, la stima degli story points e' avvenuta tramite planning poker. Riportiamo il documento citato anche per lo sprint 1 aggiornato.
-[Planning Poker Spreadsheet](https://docs.google.com/spreadsheets/d/1ZsagHvkEywKgXznf8OtSIWYqqPrmKsQrRjoeUyt-5_g/edit?usp=sharing)
+Effettuare delle stime è sempre molto critico in quanto ogni stima che ogni membro del team propone, potrebbe impattare qualcun altro. È quindi importante saper effettuare delle stime corrette e ben giustificate. Fornire un numero in story points per una stima è semplice, giustificarla è un po' più difficile. Per questo come per lo Sprint 1, la stima degli story points e' avvenuta tramite la tecnica del planning poker. Ogni membro del gruppo, senza subire influenze da nessun altro ha fornito una stima in story points. Al termine di questa fase, ogni membro del team ha mostrato la propria stima, fornendo della giustificazioni. Alla fine il team dopo un'attenta discussione eseguita su ogni user story, è giunto ad un compromesso: la stima in story points della user story. Durante questa fase il Product owner risponde alle domande del team, fornendo chiarimenti a tutti i dubbi sulle singole user stories. La metodologia Agile mira ad evitare di lasciare scoperti dubbi. Qu
+
+Riportiamo nella seguente tabella stime dei singoli membri del team, aggiornato allo Sprint 2. 
+| Id | User Story           | Compromesso | Vittoria | Fabrizio | Laurence |
+| -- | -------------------- | ----------- | -------- | -------- | -------- |
+| 1  | impact\_calc         | 1           | 1        | 1        | 0.5      |
+| 2  | private\_area\_login | 40          | 20       | 40       | 40       |
+| 3  | logout               | 2           | 2        | 5        | 8        |
+| 4  | food\_insertion      | 13          | 20       | 13       | 8        |
+| 5  | find\_food\_item     | 8           | 8        | 20       | 8        |
+| 6  | garbage\_insertion   | 13          | 20       | 13       | 8        |
+| 7  | transport\_insertion | 5           | 13       | 5        | 8        |
+| 8  | remove\_activity     | 5           | 5        | 5        | 2        |
+| 9  | list\_activities     | 20          | 20       | 8        | 20       |
+| 10 | anonymous\_stats     | 40          | 20       | 40       | 20       |
+| 11 | new\_food\_insertion | 5           | 3        | 8        | 20       |
+| 12 | follow\_user         | 13          | 13       | 20       | 40       |
+| 13 | unfollow\_user       | 13          | 8        | 13       | 13       |
+| 14 | user\_profile        | 20          | 20       | 8        | 13       |
+| 15 | select\_language     | 5           | 8        | 5        | 3        |
+| 16 | global\_stats        | 8           | 13       | 3        | 13       |
+| 17 | login\_ nf3          | 20          | 20       | 8        | 5        |
+| 18 | followers\_stats     | 40          | 40       | 2        | 40       |
+| 19 | tips                 | 3           | 8        | 2        | 13       |
+| 20 | responsiveness\_nf1  | 100         | ?        | 100      | 100      |
+| 21 | responsiveness\_nf2  | 40          | ?        | 40       | 40       |
 
 ##### Sprint Backlog
 Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheets/d/1Pf8crqO318V_Xpf3Zlb7GLUxrjg5vzVw1Fmpyg304ME/edit?usp=sharing) contenente lo Sprint Backlog.
