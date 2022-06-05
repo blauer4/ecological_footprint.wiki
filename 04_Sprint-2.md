@@ -60,11 +60,11 @@ Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheet
 Come si evince dal burndown chart, anche per questo secondo il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi. Nonostante ciò, una user story, select_language, non è stata portata a compimento. Questo deriva dal fatto che il team ha sovrastimato l'importanza di questa user story, la web-app è stata comunque sviluppata in lingua inglese per sopperire al problema di compatibilità linguistica.
 
 ##### Stima della capacità e della velocity
-Riportiamo per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 150 ore e una conseguente velocity pari al focus factor dello sprint 1, ovvero il 69.4% di 105 ore che corrispondono a 101 ore. 
+Riportiamo per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 150 ore e una conseguente velocity pari al focus factor dello sprint 1, ovvero il 69.4% di 150 ore che corrispondono a 104 ore. 
 
 | Stima della capacità del gruppo: | 150 ore |
 |----------------------------------|---------|
-| Stima della velocity del gruppo: | 101 ore |
+| Stima della velocity del gruppo: | 104 ore |
 
 ### Test cases
 La fase di testing è stata effettuata tramite una metodologia combinata tra, black-box, white box (utilizzando la libreria di supertest) e human testing. 
