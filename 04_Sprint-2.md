@@ -57,7 +57,7 @@ Riportiamo nella seguente tabella stime dei singoli membri del team, aggiornato 
 
 ##### Sprint Backlog
 Riportiamo il link allo [Spreadsheet Google](https://docs.google.com/spreadsheets/d/1Pf8crqO318V_Xpf3Zlb7GLUxrjg5vzVw1Fmpyg304ME/edit?usp=sharing) contenente lo Sprint Backlog.
-Come si evince dal burndown chart, anche per questo secondo il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi. Nonostante cio', una user story, select_language, non e' stata portata a compimento. Questo deriva dal fatto che il team ha sottostimato la difficolta' di questa user story, la web-app e' stata compumque sviluppata in lingua inglese per sopperire al problema di compatibilita' linguistica.
+Come si evince dal burndown chart, anche per questo secondo il team ha deciso di rimanere sotto la linea dell’andamento ideale per cercare di avere agio nelle fasi finali dello sprint, per eventuali criticità e problemi. Nonostante cio', una user story, select_language, non e' stata portata a compimento. Questo deriva dal fatto che il team ha sovrastimato l'importanza di questa user story, la web-app e' stata comunque sviluppata in lingua inglese per sopperire al problema di compatibilita' linguistica.
 
 ##### Stima della capacità e della velocity
 Riportiamo per completezza la stima della capacità e delle velocity del team per questo sprint. Si è stimata per questo sprint una capacità totale di 105 ore e una conseguente velocity pari al focus factor dello sprint 1, ovvero il 69.4% di 105 ore che corrispondono a 72 ore. 
@@ -84,13 +84,13 @@ Il testing e' avvenuto anche tramite human testing: in particolare nei casi in c
 
 
 ### Sprint review
-All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. 
-Nella revisione finale a luce della seconda release, si puo' affermare che sono state sviluppate quasi la totalita' delle user stories previste. L'unica user story che non e' stata soddisfatta e' quella che riguarda la scelta della lingua: come specificato sopra, il team ha sottostimato il tempo necessario per implementare questa feature e ha preferito implementare l'applicazione in lingua inglese. 
-Anche in fase di develop, sono state modificate alcume API per un corretto e piu' facile sviluppo dell'applicazione:
-* per l'utente sono stati aggiunti un campo intero per conservare mano a mano l'impatto totale dell'utente e una losta di id_utente che rappresenta la lista degli utenti "seguiti" dal soggetto.
-... ALTRO??
+All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. Lo Scrum Team mostra in questa fase il risultato del proprio lavoro agli stakeholder e discute l'avanzamento verso il Product Goal. In questa fase si passa in rassegna il lavoro portato al termine durante lo Sprint.
 
-Gli aspetti grfici che sono stati spostati dal primo al secondo sprint come la responsività sono stati portati a termine correttamente: la grafica e' stata adattata anche a schermi ridotti. Di fatto per tutto il processo ha seguito i vari punti del manifesto Agile.
+Nella revisione finale a luce della seconda release, si puo' affermare che sono state sviluppate quasi la totalita' delle user stories previste. L'unica user story che non e' stata soddisfatta e' quella che riguarda la scelta della lingua: come specificato sopra, il team ha sovrastimato l'importanza di questa feature e ha preferito implementare l'applicazione in lingua inglese. 
+Anche in fase di sviluppo, sono state modificate alcume API per un corretto e piu' facile sviluppo dell'applicazione:
+* per l'utente sono stati aggiunti un campo intero per conservare mano a mano l'impatto totale dell'utente e una losta di id_utente che rappresenta la lista degli utenti "seguiti" dal soggetto.
+
+Per garantire la compatibilità con la vecchia versione risultato del primo Sprint, sono stati mantenuti gli endpoint riguardanti la versione 1. Gli aspetti grfici che sono stati spostati dal primo al secondo sprint come la responsività sono stati portati a termine correttamente: la grafica e' stata adattata anche a schermi ridotti. Di fatto per tutto il processo sono stati seguiti i vari punti del manifesto Agile.
 
 
 ### Product backlog refinement
@@ -100,6 +100,10 @@ Eccetto la user story riguardante la funzionalita' linguistica, tutte le user st
 Il product backlog aggiornato e' dispobibile al seguente link: [Product Backlog aggiornato nella Milestone #6](https://docs.google.com/spreadsheets/d/1N57MU4uEJr6PoL5IYy6poAwqbvZhe2RpSq7b3f1eMp8/edit?usp=sharing)
 
 ### Sprint retrospective
+Lo Scrum Team in questa fase ispezione come è andto lo Sprint relativamente agli individui, alle interazioni, ai processi, agli strumenti ed alla propria Definition of Done. Dai punti del Manifesto Agile riportiamo infatti l'importanza dei seguenti punti:
+* individui ed interazioni, piuttosto che processi e strumenti
+* software funzionante rispetto alla documentazione
+
 I meeting si sono rivelati importanti per il conseguimento della metodologia agile-scrum al fine di rilasciare la seconda e ultima release funzionale. Come per il primo sprint, la dislocazione logistica dei membri del gruppo, ha fatto sì che alcune volte due di noi si trovassero in presenza per lavorare sul progetto, mentre il terzo lavorasse da remoto. Nonostante ciò, grazie all’utilizzo di piattaforme per la comunicazione in tempo reale, ogni membro del gruppo ha lavorato spesso in parallelo con gli altri.
 
 La divisione del numero delle user stories tra il primo e secondo sprint è stata dettata dalla disponibilità dei membri del gruppo: ognuno ha messo in evidenza i propri impegni personali in previsione dei periodi di sprint per riuscire a trovare un equilibrio che permetta la conclusione del progetto nei tempi previsti. Avendo ora concluso il secondo sprint, si nota che la divisione delle user stories e' stata sensata e per lo piu' corretta.
