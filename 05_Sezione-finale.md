@@ -8,7 +8,7 @@ Per la realizzazione di questo progetto, a completamento della metodologia Agile
 
 Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con le corrispondenti Github Action** in cui ogni componente ha collaborato attivamente. 
 
-Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. Si rimanda all README per il link di Heroku utilizzato per il deploy della nostra applicazione.
+Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. Si rimanda paragrafo "Deployment e dettagli accesso" per il link di Heroku utilizzato per il deploy della nostra applicazione e per le informazioni per l'utilizzo.
 
 #### Stack tecnologico utilizzato
 Nell'applicazione si sono utilizzate le seguenti tecnologie:
