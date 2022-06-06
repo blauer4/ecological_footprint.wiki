@@ -9,6 +9,7 @@ La repository verrà organizzata seguendo la seguente struttura:
 * `.env` : file contenente le dichiarazioni di variabili necessarie per l'avvio corretto dell'applicazione
 * `.env.example` : template da utilizzare come base per la scrittura del file `.env`
 * `oas3.yaml` : la documentazione dell'API Rest scritta utilizzando Swagger e OpenAPI
+* `__tests__` : unit test per l'applicazione
 
 ### Strategia di branching
 La strategia di branching utilizzata seguirà la strategia proposta in aula di "Gitflow":
