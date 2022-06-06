@@ -109,5 +109,11 @@ I meeting si sono rivelati importanti per il conseguimento della metodologia agi
 
 La divisione del numero delle user stories tra il primo e secondo sprint è stata dettata dalla disponibilità dei membri del gruppo: ognuno ha messo in evidenza i propri impegni personali in previsione dei periodi di sprint per riuscire a trovare un equilibrio che permetta la conclusione del progetto nei tempi previsti. Avendo ora concluso il secondo sprint, si nota che la divisione delle user stories è stata sensata e per lo più corretta.
 
+Nel passaggio dallo Sprint 1 allo Sprint 2, mostra come il team abbia migliorato le sue abilità:
+* in termini di capacità di lavorare in gruppo e di collaborazione;
+* in termini di tecnologie utilizzate per garantire la responsività;
+* in termini di problem solving;
+* in termini di efficienza nello sviluppo, meno ore di lavoro speso ad apprendere le tecnologie da adottare.
+
 In generale, il gruppo ha lavorato bene seguendo i principi della metodologia Agile, non abbiamo rilevato particolari criticità nel conseguimento del progetto: essendo un gruppo di studenti che ha precedentemente lavorato insieme per altri corsi universitari, si apprezza la coesione e l’equilibrio del gruppo, generalmente senza attriti tra i componenti.
 
