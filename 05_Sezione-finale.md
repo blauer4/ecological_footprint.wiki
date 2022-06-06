@@ -14,6 +14,11 @@ Da un punto di vista Server side, abbiamo che:
 ![Blank diagram(1)](https://user-images.githubusercontent.com/15068390/172180323-ecbea5f1-5e45-43f5-ad9f-3ce039c9188c.png)
 
 #### Diagramma dei componenti server
+L'architettura Server che si è deciso di utilizzare non è dislocata su un uninco server. Le varie componenti della parte Server-Side del diagramma sopra sono dislocate su macchine distinte. Vediamo in particolare dal diagramma sotto che :
+* la parte di API si trova assieme all'implementazione dell'interfaccia grafica, su una macchina offerta dalla piattaforma cloud di Heroku;
+* il database MongoDB è memorizzato in cloud su una macchina fornita dal servizo di database cloud Atlas 
+* la parte di Continuous integration e Continuous Deploy è eseguita in cloud su una macchina docker basata su Ubuntu offerta da GitHub. Questo permette di eseguire un deploy fittizio sulla macchina Ubuntu offerta da GitHub e dopo i test eseguire il deploy su Heroku.
+  
 ![Blank diagram](https://user-images.githubusercontent.com/15068390/172180118-c474571a-78a0-4c14-9c69-5be87e607c97.png)
 
 Per quanto riguarda lo sviluppo del web-service si è utilizzato node.Js, come indicato a lezione, collegandolo ad un database mongoDB.
