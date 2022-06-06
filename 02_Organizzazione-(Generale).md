@@ -39,14 +39,14 @@ Per completezza riportiamo la descrizione di tutti i branch utilizzati durante l
 
 ##### Branch - Sprint 2
 Durante questo secondo sprint sono stati aggiunti i seguenti branch:
-* `feature/follow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di cercare tra gli utenti della web app conoscenti a partire dal nome utente ed eventualemnte aggiungerli agli amici
-* `feature/follower_stats`, qui e' stata implementata la ononima user story, lo scopo del branch e' di visualizzare una classifica tra i conoscenti aggiunti ai propri amici in base ai valori di impatto ambientale inseriti
-* `feature/responsivness`, qui e' stata implementata i requisiti non funzionali rappresentati come user sories 20 e 21: lo scopo del branch e' di migliorare l'interfaccia UI in modo che possa essere veloce e responsiva anche per schermi di ridotte dimensioni, compresi gli schermi di dispositivi mobili. Questo aumenta la fuibilita' del prodotto.
+* `feature/follow_user`, qui è stata implementata la omonima user story, lo scopo del branch è di dare la possibilità all'utente di cercare tra gli utenti della web app conoscenti a partire dal nome utente ed eventualemnte aggiungerli agli amici
+* `feature/follower_stats`, qui è stata implementata la omonima user story, lo scopo del branch è di visualizzare una classifica tra i conoscenti aggiunti ai propri amici in base ai valori di impatto ambientale inseriti
+* `feature/responsivness`, qui è stata implementata i requisiti non funzionali rappresentati come user sories 20 e 21: lo scopo del branch è di migliorare l'interfaccia UI in modo che possa essere veloce e responsiva anche per schermi di ridotte dimensioni, compresi gli schermi di dispositivi mobili. Questo aumenta la fuibilità del prodotto.f
 * `feature/testing`, qui sono stati implementati i test case di user stories facenti parte sia del primo sprint che del secondo. 
-* `feature/tips`, qui e' stata implementata la ononima user story, lo scopo del branch e' di far visualizzare all'utente consigli per migliorare il proprio stile di vita.
-* `feature/unfollow_user`, qui e' stata implementata la ononima user story, lo scopo del branch e' di dare la possibilita' all'utemte di eliminate gli utenti presenti nella lista degli amici nel caso siano stati inseriti per errore
-* `feature/user_profile`qui,  e' stata implementata la ononima user story, lo scopo del branch e' di dare all'utente la possibilita' di visualizzare in maniera facile ed immediata il proprio profilo - compresi gli amici - e di poterne modificare i contenuti.
-* `feature/user_profile_UI`, qui e' stata implementata la ononima user story, insieme al branch descritto appena sopra:  lo scopo del branch e' di realizazre un'intrerfaccia congrua a quanto viene implementato nel branch `feature/user_profile` 
+* `feature/tips`, qui è stata implementata la omonima user story, lo scopo del branch è di far visualizzare all'utente consigli per migliorare il proprio stile di vita.
+* `feature/unfollow_user`, qui è stata implementata la omonima user story, lo scopo del branch è di dare la possibilità all'utemte di eliminaee gli utenti presenti nella lista degli amici nel caso siano stati inseriti per errore
+* `feature/user_profile`qui,  è stata implementata la omonima user story, lo scopo del branch è di dare all'utente la possibilità di visualizzare in maniera facile ed immediata il proprio profilo - compresi gli amici - e di poterne modificare i contenuti.
+* `feature/user_profile_UI`, qui è stata implementata la omonima user story, insieme al branch descritto appena sopra:  lo scopo del branch è di realizazre un'intrerfaccia congrua a quanto viene implementato nel branch `feature/user_profile` 
 
 ##### Conclusioni strategia di branching
 La strategia di branching utilizzata ci ha permesso di avere il pieno controllo della repository in un clima di sviluppo basato sulla metodologia SCRUM: la gestione dei conflitti che spesso possono crearsi nell'aggiunta di commit da più membri del team ci è risultata alquanto semplice per via dell'utilizzo di questa strategia. 
