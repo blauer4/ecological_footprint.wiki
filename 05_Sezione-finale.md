@@ -1,7 +1,19 @@
 ### Deploy
 #### Diagramma infrastrutturale
 ![structural_diagram](https://user-images.githubusercontent.com/56732985/171873413-67f4f863-d349-4115-b7ae-eaa0dfc94aac.png)
-Il nostro sito si è attenuto alla struttura proposta in sede di lezione. Il framework di riferimento per lo sviluppo della UI è stato scelto in bootstrap per via delle semplicità ed immediatezza di utilizzo, ed anche perché le pagine create sono state create tutte staticamente, visto la modesta quantità di pagine prodotte. Inoltre bootstrap offre un supporto per la responsività "out of the box", facilitando il lavoro ai sviluppatori. 
+Il nostro sito si è attenuto alla struttura proposta in sede di lezione. Da un punto di vista della parte server side e la parte client side, riportiamo il seguente diagramma che rappresenta come client e infrastruttura server comunicano. 
+Nel diagramma è visibile come il client  comunica con la Web App:
+* Il client comunica con l'API scambiando informazioni in formato JSON. 
+* Il client comunica con l'interfaccia grafica dell'applicazione inviando delle richieste standard per le API RESTful, tra queste riportiamo `GET`, `POST`, `PUT` e `DELETE`. L'interfaccia grafica risponde all'utente con una pagina HTML.
+
+Da un punto di vista Server side, abbiamo che:
+* la parte grafica dell'applicazione comunica direttamente con l'API, utilizzando un'interfaccia JSON e delle richieste HTTP
+* il Web Service, corrispondente agli endpoint dell'API, implementa uno Stack tecnologico basato su Node JS, sfruttando librerie Express e Mongoose. L'API comunica infine con il Database Mongo DB utilizzando la libreria Mongoose.
+* il database contenente tutte le informazioni del sistema comunica infine con il Web service
+
+#### Diagramma dei componenti server
+
+
 Per quanto riguarda lo sviluppo del web-service si è utilizzato node.Js, come indicato a lezione, collegandolo ad un database mongoDB.
 #### CI/CD 
 Per la realizzazione di questo progetto, a completamento della metodologia Agile e Scrum, e' stata utilizzata la pratica di CI/CD, ovvero _contiuous integration_ e _continuous delivery_. La combinazione di queste pratiche permette forza la coesistenza tra sviluppo, testing e deployment, facendo si' che possa essere rilasciato un prodotto funzionale anche se solamente parziale. La combinazione tra CI e CD permette anche di avere un controllo piu' ampio del prodotto, collaborando all'individuazione di vulnerabilita' o bug che potrebbero mettere in crisi il sistema se scoperti tardivamente.
