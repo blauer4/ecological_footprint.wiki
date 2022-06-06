@@ -46,6 +46,9 @@ Nell'applicazione si sono utilizzate le seguenti tecnologie:
 - Frontend:
   - **Bootstrap** v5.1.3 per una grafica semplificata
 
+# Versioning
+Al fine di garantire un corretto versioneamento dell’API, è stata rilasciata nel primo Sprint una versione 1 del prodotto. Questo è stato possibile grazie alla possibilità di utilizzare delle etichette (Tag) su GitHub. Al termine di questo Sprint è invece stato rilasciato il prodotto finale sotto il Tag v2. Riportiamo il [link alle due Release effettuate](https://github.com/Lollixzc/ecological_footprint/releases).
+
 # Conclusioni
 Alla conclusione del secondo sprint e dell'intero progetto, possiamo dire di avere imparato a utilizzare la metodologia agile in collaborazione al metodo scrum e sono stati colti a pieno i punti di forza di tale combinazione. 
 Di seguito alcune considerazioni sul progetto. 
