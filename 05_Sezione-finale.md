@@ -22,7 +22,7 @@ L'architettura Server che si è deciso di utilizzare non è dislocata su un unin
 ![Blank diagram](https://user-images.githubusercontent.com/15068390/172180118-c474571a-78a0-4c14-9c69-5be87e607c97.png)
 
 ## CI/CD 
-Per la realizzazione di questo progetto, a completamento della metodologia Agile e Scrum, e' stata utilizzata la pratica di CI/CD, ovvero _contiuous integration_ e _continuous delivery_. La combinazione di queste pratiche permette forza la coesistenza tra sviluppo, testing e deployment, facendo si' che possa essere rilasciato un prodotto funzionale anche se solamente parziale. La combinazione tra CI e CD permette anche di avere un controllo piu' ampio del prodotto, collaborando all'individuazione di vulnerabilita' o bug che potrebbero mettere in crisi il sistema se scoperti tardivamente.
+Per la realizzazione di questo progetto, a completamento della metodologia Agile e Scrum, e' stata utilizzata la pratica di CI/CD, ovvero _continuous integration_ e _continuous delivery_. La combinazione di queste pratiche permette forza la coesistenza tra sviluppo, testing e deployment, facendo si' che possa essere rilasciato un prodotto funzionale anche se solamente parziale. La combinazione tra CI e CD permette anche di avere un controllo piu' ampio del prodotto, collaborando all'individuazione di vulnerabilita' o bug che potrebbero mettere in crisi il sistema se scoperti tardivamente.
 
 Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con una corrispondente Github Action** in cui ogni componente ha collaborato attivamente. 
 
