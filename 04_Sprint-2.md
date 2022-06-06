@@ -92,6 +92,7 @@ Anche in fase di sviluppo, sono state modificate alcune API per un corretto e pi
 
 Per garantire la compatibilità con la vecchia versione risultato del primo Sprint, sono stati mantenuti gli endpoint riguardanti la versione 1. Gli aspetti grafici che sono stati spostati dal primo al secondo sprint come la responsività sono stati portati a termine correttamente: la grafica è stata adattata anche a schermi ridotti. Di fatto per tutto il processo sono stati seguiti i vari punti del manifesto Agile.
 
+È da notare che il goal dello sprint è stato raggiunto: la parte principale di creazione di un social network integrato nella Web App è stata completata, infatti con il termine di questo sprint l’utente può creare una sorta di interazione con altri membri della piattaforma. La gestione del profilo e la visualizzazione dei dati statistici sono state inoltre portate a termine, garantendo sempre la responsività del sistema. Col termine dello sprint e il rilascio della versione 2, possiamo dichiarare che il prodotto è completo di tutte le funzionalità che sono state specificate nel Goal dello Sprint.
 
 ### Product backlog refinement
 Il product backlog è stato modificato utilizzando la metodologia dell' `Inspect & Adapt`. Si è osservato infatti che l'importanza di alcune user stories andava definita diversamente.
