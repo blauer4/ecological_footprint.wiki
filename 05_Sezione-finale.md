@@ -1,6 +1,6 @@
 ### Deploy
 #### Diagramma infrastrutturale
-![structural_diagram](https://user-images.githubusercontent.com/56732985/171873413-67f4f863-d349-4115-b7ae-eaa0dfc94aac.png)
+
 Il nostro sito si è attenuto alla struttura proposta in sede di lezione. Da un punto di vista della parte server side e la parte client side, riportiamo il seguente diagramma che rappresenta come client e infrastruttura server comunicano. 
 Nel diagramma è visibile come il client  comunica con la Web App:
 * Il client comunica con l'API scambiando informazioni in formato JSON. 
@@ -11,8 +11,10 @@ Da un punto di vista Server side, abbiamo che:
 * il Web Service, corrispondente agli endpoint dell'API, implementa uno Stack tecnologico basato su Node JS, sfruttando librerie Express e Mongoose. L'API comunica infine con il Database Mongo DB utilizzando la libreria Mongoose.
 * il database contenente tutte le informazioni del sistema comunica infine con il Web service
 
-#### Diagramma dei componenti server
+![Blank diagram(1)](https://user-images.githubusercontent.com/15068390/172180323-ecbea5f1-5e45-43f5-ad9f-3ce039c9188c.png)
 
+#### Diagramma dei componenti server
+![Blank diagram](https://user-images.githubusercontent.com/15068390/172180118-c474571a-78a0-4c14-9c69-5be87e607c97.png)
 
 Per quanto riguarda lo sviluppo del web-service si è utilizzato node.Js, come indicato a lezione, collegandolo ad un database mongoDB.
 #### CI/CD 
