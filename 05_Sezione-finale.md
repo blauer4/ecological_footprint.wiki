@@ -1,5 +1,5 @@
-### Deploy
-#### Diagramma infrastrutturale
+# Deploy
+## Diagramma infrastrutturale
 
 Il nostro sito si è attenuto alla struttura proposta in sede di lezione. Da un punto di vista della parte server side e la parte client side, riportiamo il seguente diagramma che rappresenta come client e infrastruttura server comunicano. 
 Nel diagramma è visibile come il client  comunica con la Web App:
@@ -13,7 +13,7 @@ Da un punto di vista Server side, abbiamo che:
 
 ![Blank diagram(1)](https://user-images.githubusercontent.com/15068390/172180323-ecbea5f1-5e45-43f5-ad9f-3ce039c9188c.png)
 
-#### Diagramma dei componenti server
+## Diagramma dei componenti server
 L'architettura Server che si è deciso di utilizzare non è dislocata su un uninco server. Le varie componenti della parte Server-Side del diagramma sopra sono dislocate su macchine distinte. Vediamo in particolare dal diagramma sotto che :
 * la parte di API si trova assieme all'implementazione dell'interfaccia grafica, su una macchina offerta dalla piattaforma cloud di Heroku;
 * il database MongoDB è memorizzato in cloud su una macchina fornita dal servizo di database cloud Atlas 
@@ -21,15 +21,14 @@ L'architettura Server che si è deciso di utilizzare non è dislocata su un unin
   
 ![Blank diagram](https://user-images.githubusercontent.com/15068390/172180118-c474571a-78a0-4c14-9c69-5be87e607c97.png)
 
-Per quanto riguarda lo sviluppo del web-service si è utilizzato node.Js, come indicato a lezione, collegandolo ad un database mongoDB.
-#### CI/CD 
+## CI/CD 
 Per la realizzazione di questo progetto, a completamento della metodologia Agile e Scrum, e' stata utilizzata la pratica di CI/CD, ovvero _contiuous integration_ e _continuous delivery_. La combinazione di queste pratiche permette forza la coesistenza tra sviluppo, testing e deployment, facendo si' che possa essere rilasciato un prodotto funzionale anche se solamente parziale. La combinazione tra CI e CD permette anche di avere un controllo piu' ampio del prodotto, collaborando all'individuazione di vulnerabilita' o bug che potrebbero mettere in crisi il sistema se scoperti tardivamente.
 
-Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con le corrispondenti Github Action** in cui ogni componente ha collaborato attivamente. 
+Per la realizzazione della parte di CI, **abbiamo utilizzato questa repository di GitHub con una corrispondente Github Action** in cui ogni componente ha collaborato attivamente. 
 
-Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. Si rimanda paragrafo "Deployment e dettagli accesso" per il link di Heroku utilizzato per il deploy della nostra applicazione e per le informazioni per l'utilizzo.
+Per la fase di CD, si e' deciso di utilizzare _Heroku_, ovvero un Cloud Application Platform che permette a noi sviluppatori di creare, utilizzare e rendere disponibili applicazione web interamente su cloud. 
 
-#### Stack tecnologico utilizzato
+## Stack tecnologico utilizzato
 Nell'applicazione si sono utilizzate le seguenti tecnologie:
 - Backend:
   - **Node.JS** con i seguenti pacchetti utilizzati:
@@ -47,7 +46,7 @@ Nell'applicazione si sono utilizzate le seguenti tecnologie:
 - Frontend:
   - **Bootstrap** v5.1.3 per una grafica semplificata
 
-### Conclusioni
+# Conclusioni
 Alla conclusione del secondo sprint e dell'intero progetto, possiamo dire di avere imparato a utilizzare la metodologia agile in collaborazione al metodo scrum e sono stati colti a pieno i punti di forza di tale combinazione. 
 Di seguito alcune considerazioni sul progetto. 
 
