@@ -81,8 +81,7 @@ Al fine di produrre un numero sensato di test cases, ci si è concentrati su bou
 Ad esempio, in fase di registrazione, nel momento in cui un campo risulta obbligatorio ma non compilato viene restituito un certo errore ed è sempre lo stesso per ogni campo: da qui è possibile realizzare una classe di equivalenza in cui ogni campo risulta vuoto.
 
 #### Human testing
-Il testing è avvenuto anche tramite human testing: in particolare nei casi in cui si verifica l'aggiornamento in tempo reale di alcuni parametri visualizzati a livello di UI, i membri del team hanno verificato che accadesse immedesimandosi nell'utente.
-
+Il testing è avvenuto anche tramite human testing: in particolare nei casi in cui si verifica l'aggiornamento in tempo reale di alcuni parametri visualizzati a livello di web service, i membri del team hanno verificato che accadesse immedesimandosi nell'utente. È stato importante passare attraverso una fase di Human testing al fine di migliorare la qualità e l'affidabilità del prodotto finale. Il computer testing, confrontato allo Human testing non riesce a considerate tutte le casistiche possibili di test da effettuare: proprio per questo è stato utilizzato nella fase di testing del nostro progetto.
 
 ### Sprint review
 All’interno dello sprint review si è preso ed analizzato il software, tramite una prova delle funzionalità programmate. L’intento è quello di capire se il software fa quello che dovrebbe fare ed ha delle criticità che vanno successivamente adattate nel prossimo sprint. Lo Scrum Team mostra in questa fase il risultato del proprio lavoro agli stakeholder e discute l'avanzamento verso il Product Goal. In questa fase si passa in rassegna il lavoro portato al termine durante lo Sprint.
